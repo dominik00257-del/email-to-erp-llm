@@ -1,5 +1,7 @@
 # AutoSim – evaluation package (minimal reproducibility set)
 
+Archived version: https://doi.org/10.5281/zenodo.25025724
+
 This package contains the data needed to verify the quantitative results reported in the article for the
 evaluation set (420 synthetic e-mails), together with aggregated results for the test set and the
 Monte Carlo economic analysis. All e-mails are synthetic; no real customer data were used.
