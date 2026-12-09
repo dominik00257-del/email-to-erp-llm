@@ -1,0 +1,22 @@
+{
+ "utworzono_utc": "2026-10-15T17:50:33Z",
+ "partia": "a759c160ff84",
+ "dopr6": "418361c7f8db",
+ "workflow_v8": "v8_6b0b7ad6575f.json",
+ "zbuduj_zapytanie_sha_wezla": "9ffc8eb6a96a",
+ "kod_H3prim": "9ffc8eb6a96a",
+ "parsuj": "v7 e450d767aca2",
+ "klasyfikacja": "v8 (= v7)",
+ "gpu": "Tesla T4, 15360 MiB",
+ "ollama": "0.40.4",
+ "model": "qwen3:8b",
+ "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+ "opcje": {
+  "temperature": 0,
+  "seed": 20261014,
+  "num_ctx": 16384
+ },
+ "think": false,
+ "format": "json",
+ "node": "v20.19.0"
+}

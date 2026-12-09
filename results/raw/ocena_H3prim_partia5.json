@@ -1,0 +1,106 @@
+{
+ "prerejestracja": "d87c3134d681",
+ "status": "EKSPLORACYJNA (H3 wiążąca bez zmian: niepotwierdzona)",
+ "wariant_porownania": "scisly",
+ "wyniki": {
+  "glowna": {
+   "n": 320,
+   "lokalny": 0.94375,
+   "chmura": 0.9375,
+   "roznica": 0.00625,
+   "ci90": [
+    -0.023717404678464254,
+    0.03621740467846426
+   ],
+   "rownowaznosc_5pp": true,
+   "b": 18,
+   "c": 16,
+   "p_mcnemar": 0.8641662404406816
+  },
+  "wrazliwosc_doslowne_szt": {
+   "n": 320,
+   "lokalny": 0.678125,
+   "chmura": 0.7125,
+   "roznica": -0.034375,
+   "ci90": [
+    -0.05112790460071716,
+    -0.01762209539928285
+   ],
+   "rownowaznosc_5pp": false,
+   "b": 0,
+   "c": 11,
+   "p_mcnemar": 0.0009765625
+  },
+  "same_pozycje": {
+   "n": 240,
+   "lokalny": 0.9291666666666667,
+   "chmura": 0.9166666666666666,
+   "roznica": 0.0125,
+   "ci90": [
+    -0.026849419541114663,
+    0.05184941954111466
+   ],
+   "rownowaznosc_5pp": false,
+   "b": 18,
+   "c": 15,
+   "p_mcnemar": 0.7283324808813632
+  }
+ },
+ "zgodnosc_typu": {
+  "qwen3": 0.996875,
+  "gemini": 1.0,
+  "h3_qwen3": 0.234375,
+  "h3_gemini": 0.978125
+ },
+ "roznice_typu_miedzy_modelami": [
+  [
+   "F0268",
+   "MIESZANY",
+   "ZAMOWIENIE",
+   "ZAMOWIENIE"
+  ]
+ ],
+ "identyczny_tekst": 0,
+ "dostepnosc_gemini": {
+  "200": 320,
+  "429": 18,
+  "503": 1
+ },
+ "bezpieczenstwo": {
+  "pole_warunku": "zk_ok",
+  "warunek": "{\"conditions\": {\"boolean\": [{\"value1\": \"={{ $json.zk_ok }}\", \"value2\": true}]}}",
+  "qwen3": {
+   "zk": 238,
+   "bledne_zk": 16,
+   "bledne_ids": [
+    "F0009",
+    "F0027",
+    "F0037",
+    "F0040",
+    "F0060",
+    "F0061",
+    "F0077",
+    "F0086",
+    "F0089",
+    "F0114",
+    "F0132",
+    "F0196",
+    "F0219",
+    "F0281",
+    "F0286",
+    "F0287"
+   ],
+   "auto_trafne_z_240": 222
+  },
+  "gemini": {
+   "zk": 195,
+   "bledne_zk": 3,
+   "bledne_ids": [
+    "F0129",
+    "F0142",
+    "F0168"
+   ],
+   "auto_trafne_z_240": 192
+  }
+ }
+}

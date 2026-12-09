@@ -1,0 +1,50 @@
+{
+ "H2_partia6": "mierzy v8 jako całość (5 zmian), reguła rozstrzygania bez zmian (poprawka 1)",
+ "H3b_miary": {
+  "bezpieczenstwo": "odsetek błędnych ZK po strażniku v8 dla obu modeli, 95% Clopper-Pearson; obok: trafne auto-ZK / zamówienia",
+  "glowna": "trafność odczytu (typ + pozycje), qwen3 − Gemini, TOST ±5 pp, 90% CI w (−0,05; +0,05); McNemar dodatkowo",
+  "raport_regul": "liczba blokad R1/R2/R3 osobno, z podziałem na błędne/trafne odczyty"
+ },
+ "dokument": "prerejestracja – doprecyzowanie 5",
+ "moment": "PRZED budową v8, PRZED generacją partii 6, PRZED H3b",
+ "ograniczenia": [
+  "przepisywanie confidence przez qwen3 – nieusuwane w prompcie (czystość H3′→H3b), opis w dyskusji"
+ ],
+ "poprzednie": [
+  "1e3de9cb3c7d",
+  "a6ed9a2dc200",
+  "d6f4c26d1f86",
+  "769043fa5821",
+  "d49f7c2fe11c",
+  "d87c3134d681"
+ ],
+ "utworzono_utc": "2026-10-14T17:37:19Z",
+ "uzasadnienie_eksploracyjne_partia5": {
+  "bledne_ZK": {
+   "gemini": "3 → 3 (R1+R2) → 0 (R1+R2+R3)",
+   "qwen3": "16 → 7 (R1+R2, 0 trafnych zablokowanych) → 0 (R1+R2+R3)"
+  },
+  "koszt_R3_partia5": "80 (qwen3) / 43 (Gemini) trafnych ZK – artefakt generatora 61B (zawsze 'szt.'), w partii 6 generator pisze jednostkę z kartoteki",
+  "pliki": {
+   "ocena_H3prim_partia5.json": "5a2af54ffa0b",
+   "ocena_H3prim_straznik2_partia5.json": "db1a822cb7cd",
+   "ocena_H3prim_straznik_partia5.json": "8f35d0a4635b"
+  },
+  "qwen3_confidence": "0.95 w 567/578 pozycji (przepisuje przykład ze wzoru JSON) – próg pewności bezużyteczny",
+  "zastrzezenie": "reguły zaprojektowane na partii 5 – liczby optymistyczne; wiążący jest wynik partii 6"
+ },
+ "zmiana_v8_nr5": {
+  "bez_zmian": [
+   "próg confidence z v7 (bez nowego progu)",
+   "prompt = wersja H3′ (kod 9ffc8eb6a96a)"
+  ],
+  "nazwa": "strażnik spójności w węźle 'Przygotuj ZK'",
+  "reguly": {
+   "R1_kartoteka": "każdy SKU w items musi istnieć w kartotece (CSV w prompcie); inaczej zk_ok=false, powód 'SKU spoza kartoteki'",
+   "R2_duplikat": "ten sam SKU więcej niż raz w items → zk_ok=false, powód 'powtórzony SKU – możliwa korekta ilości'",
+   "R3_jednostki": "strażnik jednostek wg doprecyzowania 3 (d49f7c2fe11c), bez zmian"
+  },
+  "skutek": "zk_ok=false → DO_CZLOWIEKA z podanym powodem; brak wywołań ERP",
+  "zakres": "identycznie dla Gemini (v8 w n8n) i qwen3 (H3b, ten sam węzeł w Node.js)"
+ }
+}

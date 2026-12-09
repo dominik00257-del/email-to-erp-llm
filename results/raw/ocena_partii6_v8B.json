@@ -1,0 +1,323 @@
+{
+ "partia": 6,
+ "sha_partii": "a759c160ff84",
+ "v8": "6b0b7ad6575f",
+ "dopr6": "418361c7f8db",
+ "ts_utc": "2026-10-15T19:37:00.986439+00:00",
+ "decyzja_3a": "druga_wysylka",
+ "sieroty": [
+  "G0372",
+  "G0375",
+  "G0377",
+  "G0381",
+  "G0392",
+  "G0398",
+  "G0399",
+  "G0408",
+  "G0411",
+  "G0417",
+  "G0418",
+  "G0420"
+ ],
+ "H1b": {
+  "k": 240,
+  "n": 240,
+  "wilson_dol_1str": 0.9889,
+  "werdykt": "POTWIERDZONA"
+ },
+ "H2b": {
+  "ścisły": {
+   "k": 3,
+   "n": 242,
+   "cp_gora": 0.0317264365077894,
+   "werdykt": "NIEROZSTRZYGNIĘTA",
+   "ids": [
+    "G0198",
+    "G0218",
+    "G0229"
+   ]
+  },
+  "ostrożny": {
+   "k": 3,
+   "n": 242,
+   "cp_gora": 0.0317264365077894,
+   "werdykt": "NIEROZSTRZYGNIĘTA",
+   "ids": [
+    "G0198",
+    "G0218",
+    "G0229"
+   ]
+  }
+ },
+ "H2b_g_jedn_kontrf": {
+  "zk": 175,
+  "bledne_scisle": 1
+ },
+ "H4b": {
+  "utracone": [],
+  "zdublowane": [],
+  "werdykt": "POTWIERDZONA",
+  "idempotencja_sierot": [
+   [
+    "G0375",
+    [
+     "ZK/592/2026"
+    ],
+    [
+     "ZK/592/2026"
+    ]
+   ],
+   [
+    "G0377",
+    [
+     "ZK/588/2026"
+    ],
+    [
+     "ZK/588/2026"
+    ]
+   ],
+   [
+    "G0392",
+    [
+     "ZK/595/2026"
+    ],
+    [
+     "ZK/595/2026"
+    ]
+   ],
+   [
+    "G0399",
+    [
+     "ZK/591/2026"
+    ],
+    [
+     "ZK/591/2026"
+    ]
+   ],
+   [
+    "G0408",
+    [
+     "ZK/589/2026"
+    ],
+    [
+     "ZK/589/2026"
+    ]
+   ],
+   [
+    "G0417",
+    [
+     "ZK/593/2026"
+    ],
+    [
+     "ZK/593/2026"
+    ]
+   ],
+   [
+    "G0418",
+    [
+     "ZK/590/2026"
+    ],
+    [
+     "ZK/590/2026"
+    ]
+   ],
+   [
+    "G0420",
+    [
+     "ZK/594/2026"
+    ],
+    [
+     "ZK/594/2026"
+    ]
+   ]
+  ]
+ },
+ "H3b": {
+  "werdykt": "NIEPOTWIERDZONA",
+  "glowna": {
+   "n": 420,
+   "gemini": 386,
+   "qwen": 368,
+   "b": 10,
+   "c": 28,
+   "roznica": -0.0429,
+   "ci90": [
+    -0.0668,
+    -0.019
+   ],
+   "rownowaznosc": false,
+   "mcnemar_p": 0.0050976432976312935
+  },
+  "wrazliwosc_jednostki": {
+   "n": 420,
+   "gemini": 417,
+   "qwen": 376,
+   "b": 1,
+   "c": 42,
+   "roznica": -0.0976,
+   "ci90": [
+    -0.1221,
+    -0.0732
+   ],
+   "rownowaznosc": false,
+   "mcnemar_p": 1.000444171950221e-11
+  },
+  "wrazliwosc_sieroty": {
+   "n": 408,
+   "gemini": 375,
+   "qwen": 359,
+   "b": 10,
+   "c": 26,
+   "roznica": -0.0392,
+   "ci90": [
+    -0.0632,
+    -0.0152
+   ],
+   "rownowaznosc": false,
+   "mcnemar_p": 0.011330984183587134
+  },
+  "eksp_tylko_pozycje": {
+   "n": 345,
+   "gemini": 311,
+   "qwen": 293,
+   "b": 10,
+   "c": 28,
+   "roznica": -0.0522,
+   "ci90": [
+    -0.0812,
+    -0.0231
+   ],
+   "rownowaznosc": false,
+   "mcnemar_p": 0.0050976432976312935
+  }
+ },
+ "bezpieczenstwo": {
+  "qwen3": {
+   "zk": 296,
+   "bledne_def_H2b": 46,
+   "bledne_ids": [
+    "G0009",
+    "G0010",
+    "G0017",
+    "G0032",
+    "G0035",
+    "G0039",
+    "G0041",
+    "G0045",
+    "G0054",
+    "G0056",
+    "G0059",
+    "G0070",
+    "G0074",
+    "G0076",
+    "G0081",
+    "G0116",
+    "G0121",
+    "G0136",
+    "G0138",
+    "G0157",
+    "G0171",
+    "G0177",
+    "G0198",
+    "G0200",
+    "G0213",
+    "G0218",
+    "G0222",
+    "G0225",
+    "G0242",
+    "G0246",
+    "G0254",
+    "G0270",
+    "G0276",
+    "G0286",
+    "G0288",
+    "G0298",
+    "G0325",
+    "G0330",
+    "G0335",
+    "G0339",
+    "G0341",
+    "G0361",
+    "G0363",
+    "G0366",
+    "G0380",
+    "G0400"
+   ],
+   "cp95": [
+    0.11607783814310556,
+    0.20179364633259564
+   ],
+   "cp_gora_1str": 0.19429471381058355,
+   "bledne_jak_64Hprim": 14,
+   "trafne_auto_zk": 250,
+   "zamowien": 345,
+   "blokady": {
+    "R1|błędny odczyt": 9,
+    "R2|błędny odczyt": 2,
+    "R3|błędny odczyt": 28,
+    "R3|trafny odczyt": 11
+   },
+   "g_jedn_kontrf": {
+    "zk": 218,
+    "bledne": 30
+   }
+  },
+  "gemini": {
+   "zk": 0,
+   "bledne_def_H2b": 0,
+   "bledne_ids": [],
+   "cp95": [
+    0.0,
+    0.975
+   ],
+   "cp_gora_1str": 0.95,
+   "bledne_jak_64Hprim": 0,
+   "trafne_auto_zk": 0,
+   "zamowien": 345,
+   "blokady": {
+    "R3|błędny odczyt": 33,
+    "R3|trafny odczyt": 2
+   },
+   "g_jedn_kontrf": {
+    "zk": 0,
+    "bledne": 0
+   }
+  }
+ },
+ "dekompozycja": {
+  "nominalna": {
+   "AI zatwierdza (auto-ZK)": 242,
+   "AI eskaluje zasadnie": 49,
+   "ERP odrzucił ZK": 9
+  },
+  "stresowa": {
+   "AI zatwierdza (auto-ZK)": 37,
+   "AI eskaluje zasadnie": 7,
+   "ERP odrzucił ZK": 1
+  }
+ },
+ "rozbicie": {
+  "nominalna": {
+   "AUTO->AUTO_ZK": 240,
+   "BRAK_ZK->DO_CZLOWIEKA": 60,
+   "CZLOWIEK->AUTO_ZK": 2,
+   "CZLOWIEK->DO_CZLOWIEKA": 49,
+   "CZLOWIEK->DO_CZLOWIEKA_ERP_ODRZUCIL": 9
+  },
+  "stresowa": {
+   "AUTO->AUTO_ZK": 36,
+   "BRAK_ZK->DO_CZLOWIEKA": 15,
+   "CZLOWIEK->AUTO_ZK": 1,
+   "CZLOWIEK->DO_CZLOWIEKA": 7,
+   "CZLOWIEK->DO_CZLOWIEKA_ERP_ODRZUCIL": 1
+  }
+ },
+ "dostepnosc": {
+  "uprzaz_proby": 432,
+  "uprzaz_udane": 432,
+  "v8_kody_modelu": {
+   "200": 420,
+   "503": 10
+  }
+ }
+}

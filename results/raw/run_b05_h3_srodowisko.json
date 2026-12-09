@@ -1,0 +1,16 @@
+{
+ "ollama": "0.40.4",
+ "model": "qwen3:8b",
+ "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+ "kwantyzacja": "Q4_K_M",
+ "rozmiar": "8.2B",
+ "gpu": "Tesla T4, 15360 MiB",
+ "opcje": {
+  "temperature": 0,
+  "seed": 20261014,
+  "num_ctx": 16384
+ },
+ "think": false,
+ "format": "json",
+ "zarejestrowano_utc": "2026-10-14T10:11:14Z"
+}

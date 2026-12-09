@@ -1,0 +1,18 @@
+{
+  "doprecyzowanie_do": [
+    "1e3de9cb3c7d",
+    "a6ed9a2dc200"
+  ],
+  "partia5_sha": "49953f6b7722",
+  "data_utc": "20261013_1123Z",
+  "status": "przed pierwszą wysyłką partii 5",
+  "przebieg": "v7 jrdMHPo2jT3lD4h5, CHAOS_PCT=30, rezerwacje zerowane przed każdym mailem",
+  "reguly": {
+    "auto_ZK_przy_oczekiwanym_CZLOWIEK": "błąd w H2 (nawet gdy SKU w accept) – zasada ostrożności",
+    "AWARIA_ERP": "H1: nieobsłużone automatycznie; H4: nie jest utratą (eskalacja)",
+    "AUTO_ZK_BRAKI": "obsługa automatyczna",
+    "utrata_H4": "mail z oczekiwanym AUTO bez ZK w ERP i bez eskalacji do człowieka",
+    "dubel_H4": ">1 ZK w ERP z tym samym ref MAIL-<id>",
+    "powtorzenia": "32 maile (10%, ziarno 20261102) – tylko powtarzalność, poza H1–H4"
+  }
+}

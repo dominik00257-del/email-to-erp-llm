@@ -1,0 +1,49 @@
+{
+ "dokument": "Doprecyzowanie 6 prerejestracji partii 6",
+ "utworzono_utc": "2026-10-15T10:03:28Z",
+ "nadrzedne": {
+  "prerejestracja_partia6_v8": "769043fa5821",
+  "doprecyzowanie3": "d49f7c2fe11c",
+  "doprecyzowanie4": "d87c3134d681",
+  "doprecyzowanie5": "6bf41e506f68"
+ },
+ "status_w_chwili_zapisu": "Partia 6 NIE wygenerowana; żadne dane partii 6 nie były oglądane.",
+ "hipotezy": "Bez zmian: H1b ≥ 60% zamówień obsłużonych automatycznie, H2b < 2% błędnych auto-ZK, H4b 0 zgubionych i 0 zdublowanych.",
+ "v8_wiazaca": {
+  "sha": "6b0b7ad6575f",
+  "plik": "v8_6b0b7ad6575f.json",
+  "n8n_id": "xm1RQYPAa1niAIma",
+  "zastapiona": {
+   "sha": "ef869dd2ace0",
+   "n8n_id": "Az9Q98J0UqOVjRFT",
+   "status": "wyłączona, zachowana jako dowód",
+   "roznica": "jedyną zmianą jest reguła R3 (g_jedn → B′) i diagnostyczne pola r3_g/r3_b"
+  }
+ },
+ "zmiana_R3": {
+  "poprzednio_g_jedn": "blokada, gdy towar ma jednostkę 'opak.' i w linii pozycji (lub treści maila) występuje 'szt'",
+  "powod_zmiany": "Wszystkie 38 towarów w opakowaniach ma w nazwie frazę '(op. N szt.)'. g_jedn blokowałaby każde poprawne zamówienie takiego towaru podane nazwą, przez co wynik H1b byłby przesądzony przez konstrukcję reguły, a nie przez działanie systemu.",
+  "B_prim": "Z linii pozycji wycinana jest fraza '(op. N szt.)'. Blokada, gdy (a) w pozostałej części występuje 'szt' albo (b) ilość zwrócona przez model nie występuje w pozostałej części linii jako liczba ani liczebnik słowny.",
+  "kryterium_akceptacji": "B′ musi zatrzymać wszystkie 10 znanych błędnych ZK z partii 5 (qwen3: 7, Gemini: 3); w przeciwnym razie pozostaje g_jedn.",
+  "wyniki_partia5_eksploracyjnie": {
+   "64H4": "10/10 znanych błędnych ZK zatrzymanych; 0 nowych blokad; zwolnione qwen3 10, Gemini 13",
+   "replay_65": "qwen3 152/0 (g_jedn 142/0), Gemini 160/0 (g_jedn 149/0); kontrola 5/5 dla obu modeli",
+   "test_n8n_66-0B": "5/5; F0009: g_jedn blokuje, B′ zwalnia, ZK z poprawną ilością 1; F0168: blokada obiema regułami"
+  },
+  "ograniczenie": "Warunek (b) uznaje dowolną liczbę z linii, także wymiar (np. '50 mm'), więc błędna ilość równa liczbie z nazwy może przejść. Zgłaszane jako ograniczenie; reguła nie jest dalej dopasowywana.",
+  "analiza_drugorzedna": "W partii 6 każdy rekord zapisuje r3_g (g_jedn) i r3_b (B′). Raportowany będzie kontrfaktyczny wynik g_jedn (liczba auto-ZK i błędnych auto-ZK) obok wiążącego wyniku B′; ma on charakter wyłącznie opisowy."
+ },
+ "nakladka_partii6": {
+  "opis": "Ok. 10% zamówień AUTO dostaje jedną pozycję towaru w opakowaniu z ilością podaną w 'szt.' (np. '– 20 szt.'); pozycja oznaczona ambiguous: true, oczekiwanie CZLOWIEK.",
+  "liczebnosc": {
+   "nominalna_G0001-G0360": 30,
+   "stresowa_G0361-G0420": 5
+  },
+  "losowanie": "ziarno 20261201; z puli pomijane maile już niejednoznaczne i od nieznanych kontrahentów",
+  "udzialy_wariantow": "bez zmian względem 61B / prerejestracji 769043fa5821",
+  "liczenie": "auto-ZK na takim mailu = błąd w H2b"
+ },
+ "odstepstwo": "Partia 5 posłużyła do projektowania i replayu reguł R1–R3 oraz B′, choć prerejestracja nie przewidywała użycia partii 5–6 do strojenia. Partia 5 była wtedy zamknięta (352/352), a jej wiążące wyniki H1–H4 pozostają bez zmian. Wszystkie wyniki B′ na partii 5 są eksploracyjne; dowodem jest partia 6.",
+ "infrastruktura": "Tunel quick tunnel (trycloudflare) może zmienić adres w trakcie przebiegu. Przed każdą wysyłką sprawdzane jest /healthz; po zerwaniu tunel jest przywracany restartem kontenera cloudflared, a wysyłka wznawiana od brakujących maili (ref UNIQUE chroni przed duplikatami). Nie jest to zatrzymanie badania w rozumieniu reguł stopu.",
+ "kolejnosc": "63Y (ten zapis) → 61C (generator partii 6, sprawdza istnienie tego SHA) → zamrożenie plików + SHA → przebieg przez v8 xm1RQYPAa1niAIma"
+}

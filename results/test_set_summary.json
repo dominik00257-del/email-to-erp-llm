@@ -1,0 +1,55 @@
+{
+ "partia": 5,
+ "wersja": "v7",
+ "chaos_pct": 30,
+ "ts": "2026-10-14T09:15:40.404487Z",
+ "H1": {
+  "mianownik": "ZAMOWIENIE wg klucza (prerejestracja)",
+  "k": 130,
+  "n": 240,
+  "wilson95_dwustr": [
+   0.4785,
+   0.6036
+  ],
+  "werdykt": "niepotwierdzona",
+  "eksploracyjne_oczek_AUTO": "130/216",
+  "eksploracyjne_bez_AWARIA_ERP": "130/163"
+ },
+ "H2": {
+  "n": 130,
+  "bledy_scisly": [
+   "F0168"
+  ],
+  "bledy_ostrozny": [
+   "F0168"
+  ],
+  "cp_gora_scisly": 0.036,
+  "cp_gora_ostrozny": 0.036,
+  "weryfikacja_erp": {
+   "bledy": [
+    "F0168"
+   ],
+   "brak_w_erp": []
+  }
+ },
+ "H4": {
+  "utracone": [],
+  "duble": {},
+  "powtorki": {
+   "obie bez ZK": 12,
+   "ten sam ZK": 15,
+   "1. bez ZK → powtórka utworzyła": 5
+  },
+  "uwaga": "ref UNIQUE w tabeli dokumenty – ochrona przed dublami przez klucz idempotencji ERP"
+ },
+ "rozbicie": {
+  "AUTO->DO_CZLOWIEKA_AWARIA_ERP": 53,
+  "CZLOWIEK->DO_CZLOWIEKA": 17,
+  "CZLOWIEK->DO_CZLOWIEKA_ERP_ODRZUCIL": 4,
+  "AUTO->AUTO_ZK": 130,
+  "BRAK_ZK->DO_CZLOWIEKA": 80,
+  "AUTO->DO_CZLOWIEKA": 33,
+  "CZLOWIEK->DO_CZLOWIEKA_AWARIA_ERP": 3
+ },
+ "poprawka_64A": "2026-10-14T09:44:00.608283+00:00"
+}

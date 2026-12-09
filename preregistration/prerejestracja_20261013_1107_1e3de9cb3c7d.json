@@ -1,0 +1,35 @@
+{
+  "data": "20261013_1107",
+  "wersja_systemu": "v7 SHA e450d767aca2",
+  "ziarno_partii5": 20261101,
+  "status_etapow_1_21": "rozpoznawcze (eksploracyjne) – nie testują hipotez",
+  "RQ": {
+    "RQ1": "Jaki odsetek zamówień mailowych system obsługuje automatycznie i z jakim odsetkiem błędów?",
+    "RQ2": "Czy model lokalny osiąga dokładność porównywalną z chmurowym?",
+    "RQ3": "Czy mechanizmy bezpieczeństwa zapobiegają utracie i dublowaniu zamówień?",
+    "RQ4": "Przy jakiej skali i jakim odsetku błędów automatyzacja jest opłacalna?"
+  },
+  "H": {
+    "H1": "Udział zamówień obsłużonych automatycznie ≥ 60% (dolna granica 95% Wilsona ≥ 0,60)",
+    "H2": "Odsetek błędnych automatycznych ZK < 2% (górna granica 95% Cloppera-Pearsona < 0,02)",
+    "H3": "Dokładność pozycji modelu lokalnego w granicach ±5 pp od chmurowego (TOST, α=0,05, pary)",
+    "H4": "Przy 30% awarii ERP: 0 utraconych i 0 zdublowanych zamówień w całej partii 5"
+  },
+  "jednostki": {
+    "H1_H2": "zamówienie (mail typu ZAMOWIENIE wg klucza)",
+    "H3": "pozycja (sku+ilość) i mail (pełna zgodność)"
+  },
+  "definicja_bledu": "ZK założone automatycznie z błędnym SKU, ilością lub kontrahentem względem klucza",
+  "analiza": [
+    "Wilson / Clopper-Pearson 95%",
+    "McNemar (pary chmura–lokalny)",
+    "TOST ±5 pp",
+    "Monte Carlo ekonomii, 10 000 losowań, rozkłady trójkątne z komórek 58/58B"
+  ],
+  "reguly": [
+    "brak wykluczeń po fakcie; odchylenia AI raportowane osobno",
+    "zmiana progów/promptu po starcie partii 5 = nowa wersja i nowa partia",
+    "wynik negatywny hipotezy raportowany tak samo jak pozytywny"
+  ],
+  "liczebnosc": "ok. 300 maili, ok. 180 zamówień; przy 0 błędach górna granica 95% ≈ 1,7% < 2%"
+}

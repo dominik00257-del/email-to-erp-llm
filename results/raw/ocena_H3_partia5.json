@@ -1,0 +1,47 @@
+{
+ "glowna": {
+  "n": 320,
+  "gemini": 290,
+  "qwen": 64,
+  "b": 0,
+  "c": 226,
+  "roznica": -0.7063,
+  "ci90": [
+   -0.7481,
+   -0.6644
+  ],
+  "rownowaznosc": 0.0,
+  "mcnemar_p": 1.8546030753437107e-68
+ },
+ "wrazliwosc_jednostki": {
+  "n": 320,
+  "gemini": 222,
+  "qwen": 64,
+  "b": 0,
+  "c": 158,
+  "roznica": -0.4938,
+  "ci90": [
+   -0.5397,
+   -0.4478
+  ],
+  "rownowaznosc": 0.0,
+  "mcnemar_p": 5.473822126268817e-48
+ },
+ "eksp_tylko_pozycje": {
+  "n": 240,
+  "gemini": 216,
+  "qwen": 212,
+  "b": 20,
+  "c": 24,
+  "roznica": -0.0167,
+  "ci90": [
+   -0.0621,
+   0.0288
+  ],
+  "rownowaznosc": 0.0,
+  "mcnemar_p": 0.651587827208914
+ },
+ "ts": "2026-10-14T11:20:15.790547+00:00",
+ "model_lokalny": "qwen3:8b@500a1f067a9f",
+ "prerejestracja": "d49f7c2fe11c"
+}

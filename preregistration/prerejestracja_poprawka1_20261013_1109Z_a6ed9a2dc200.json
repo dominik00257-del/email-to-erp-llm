@@ -1,0 +1,14 @@
+{
+  "poprawka_do": "prerejestracja_20261013_1107_1e3de9cb3c7d.json",
+  "sha_oryginalu": "1e3de9cb3c7d",
+  "data_utc": "20261013_1109Z",
+  "status": "przed zebraniem jakichkolwiek danych partii 5",
+  "powod": "błąd w obliczeniu liczebności: H2 dotyczy auto-ZK (~74% zamówień), nie wszystkich zamówień; przy 180 zamówieniach (~133 auto-ZK) H2 była niepotwierdzalna nawet przy 0 błędów",
+  "zmiany": {
+    "liczebnosc": "320 maili, warstwowo: 75% ZAMOWIENIE (240), 25% inne typy (80); oczekiwane ~178 auto-ZK",
+    "H2": "górna jednostronna granica 95% Cloppera-Pearsona odsetka błędnych auto-ZK < 0,02",
+    "regula_H2": "potwierdzona: górna granica < 2%; odrzucona: dolna granica > 2%; inaczej nierozstrzygnięta",
+    "strefa_czasu": "wszystkie znaczniki czasu w UTC"
+  },
+  "bez_zmian": "RQ1–RQ4, H1, H3, H4, definicja błędu, metody analizy, reguły"
+}

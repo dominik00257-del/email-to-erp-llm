@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: Please cite the article and this dataset.
+title: 'From e-mail to ERP – data and code'
+license: CC-BY-4.0
+version: 1.0.0
+authors:
+  - family-names: Metelski
+    given-names: Dominik
+    orcid: https://orcid.org/0000-0003-0195-0342
+  - family-names: Sobieraj
+    given-names: Janusz
+    orcid: https://orcid.org/0000-0002-0819-7384

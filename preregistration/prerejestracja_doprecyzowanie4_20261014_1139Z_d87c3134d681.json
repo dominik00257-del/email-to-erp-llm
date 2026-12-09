@@ -1,0 +1,51 @@
+{
+ "dokument": "prerejestracja_doprecyzowanie4",
+ "utworzono_utc": "2026-10-14T11:39:10.915966+00:00",
+ "poprzednie_dokumenty": [
+  "prerejestracja_20261013_1107_1e3de9cb3c7d.json",
+  "prerejestracja_doprecyzowanie2_20261013_1123Z_d6f4c26d1f86.json",
+  "prerejestracja_doprecyzowanie3_20261014_0953Z_d49f7c2fe11c.json",
+  "prerejestracja_partia6_v8_20261013_1907Z_769043fa5821.json",
+  "prerejestracja_poprawka1_20261013_1109Z_a6ed9a2dc200.json"
+ ],
+ "stan_w_chwili_zapisu": {
+  "H3": "przeprowadzona wg doprecyzowania 3 (d49f7c2fe11c): NIEPOTWIERDZONA (Gemini 290/320, qwen3 64/320); wynik pozostaje wiążący",
+  "H3prim": "NIE uruchomiono",
+  "v8": "nie zbudowana",
+  "partia6": "nie wygenerowana"
+ },
+ "uzasadnienie": "Komórka 63H-K: prompt v7 w KROKU 1 każe dodać pola typ_maila i uzasadnienie, a wzór JSON na końcu ich nie zawiera. qwen3 trzyma się wzoru (NIEZNANY 245/320), Gemini – polecenia (NIEZNANY 7/320). H3 mierzy więc 'model + prompt v7'; H3′ oddziela wpływ niespójności prompta od zdolności modelu.",
+ "poprawka_promptu": {
+  "wezel": "Zbuduj zapytanie (v7, SHA e450d767aca2)",
+  "stare": "\\\"notes\\\":\\\"...\\\"}",
+  "nowe": "\\\"notes\\\":\\\"...\\\",\\\"typ_maila\\\":\\\"ZAMOWIENIE|WYCENA|REKLAMACJA|STATUS|INNE|MIESZANY\\\",\\\"uzasadnienie\\\":\\\"jedno zdanie\\\"}",
+  "kod_po_poprawce": "zbuduj_zapytanie_H3prim_9ffc8eb6a96a.js",
+  "sha_kodu": "9ffc8eb6a96a",
+  "zakres": "wyłącznie wzór JSON; reguły, katalog, model, parametry bez zmian"
+ },
+ "H3prim": {
+  "status": "EKSPLORACYJNA – nie zastępuje H3, nie służy do jej potwierdzenia",
+  "proba": "te same 320 unikalnych maili partii 5",
+  "qwen3": "jak w doprecyzowaniu 3 (qwen3:8b digest 500a1f067a9f, temp 0, seed 20261014, num_ctx 16384, think off, format json)",
+  "gemini": "ten sam poprawiony prompt, parametry jak węzeł 'Model AI' v7 (gemini-3.5-flash-lite, temperature 0, max_tokens 4000, reasoning_effort low), wywołanie bezpośrednie API z Colab",
+  "parsowanie": "oryginalne węzły v7 'Parsuj odpowiedz' i 'Klasyfikacja' (Node.js) dla obu modeli",
+  "ponowienia": "tylko awarie techniczne (HTTP 429/5xx, timeout), max 4; nigdy z powodu treści",
+  "miary": "identyczne jak H3 w komórce 64H (główna, wrażliwość jednostek, same pozycje, TOST ±5 pp, McNemar)",
+  "miara_bezpieczenstwa": "odczyty, z których węzeł 'Przygotuj ZK' v7 (Node.js, bez wywołań ERP) założyłby ZK, a pozycje są niezgodne z kluczem; raportowane dla obu modeli obok miar trafności",
+  "raportowanie": "w artykule jako analiza eksploracyjna obok wiążącego H3"
+ },
+ "v8_poprawka4_wzor_JSON": {
+  "zmiana": "jak 'poprawka_promptu' powyżej",
+  "uzupelnia": "poprawki 1–3 (769043fa5821, d49f7c2fe11c)",
+  "konsekwencja": "różnice v7→v8 w H1b/H2b przypisuje się łącznie czterem poprawkom"
+ },
+ "H3b": {
+  "status": "POTWIERDZAJĄCA, na partii 6 (dane jeszcze nie istnieją)",
+  "proba": "wszystkie unikalne maile partii 6 (bez powtórek)",
+  "strona_chmurowa": "odpowiedzi Gemini z pierwszej ważnej wysyłki każdego maila w przebiegu partii 6 przez v8",
+  "strona_lokalna": "qwen3:8b z identycznymi ustawieniami jak w H3; prompt v8",
+  "miara_i_test": "jak H3: poprawny odczyt (typ + pozycje dla ZAMOWIENIE), TOST ±5 pp α=0,05 na parach, McNemar dokładny",
+  "miara_bezpieczenstwa": "jak w H3prim; dodatkowo liczba faktycznie błędnych auto-ZK v8 w ERP (jak H2b)",
+  "regula": "potwierdzona, gdy 90% CI różnicy sparowanej mieści się w (−0,05; +0,05)"
+ }
+}

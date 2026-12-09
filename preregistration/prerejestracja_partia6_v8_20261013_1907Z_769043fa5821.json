@@ -1,0 +1,51 @@
+{
+ "data_utc": "2026-10-13T19:07:05Z",
+ "definicje": "jak w doprecyzowaniu d6f4c26d1f86 (błąd, utrata, dubel, AWARIA_ERP, auto-ZK przy oczekiwanym CZLOWIEK = błąd)",
+ "dokument": "prerejestracja_partia6_v8",
+ "hipotezy": {
+  "H1b": "nominalny: udział zamówień obsłużonych automatycznie ≥ 60% (dolna granica 95% Wilsona ≥ 0,60)",
+  "H2b": "nominalny: błędne auto-ZK < 2% (górna jednostronna 95% Cloppera-Pearsona < 0,02); reguła: potwierdzona / odrzucona (dolna > 2%) / nierozstrzygnięta",
+  "H4b": "stresowy: 0 utraconych i 0 zdublowanych zamówień"
+ },
+ "miary_dodatkowe_zaplanowane": [
+  "dekompozycja zamówień: AI zatwierdza / AI eskaluje zasadnie / AI eskaluje niezasadnie / blokada infrastruktury",
+  "dostępność modelu = udane wywołania / wszystkie próby (z pliku dostępności uprzęży)",
+  "liczba ponowień /stany i modelu na mail"
+ ],
+ "motywacja": "diagnoza techniczna (komórki 63E, 63F), nie wartości H1–H4: (a) węzeł 'Model AI' bez ponawiania – Gemini 503 'high demand' w 44/120 wywołań; (b) 'Sprawdz stany (HTTP)' – wbudowane ponawianie n8n nieskuteczne przy onError=continueRegularOutput (chaos obejmuje /stany: 27% 500 przy CHAOS 30%)",
+ "odwolania": {
+  "doprecyzowanie2": "d6f4c26d1f86",
+  "poprawka1": "a6ed9a2dc200",
+  "prerejestracja": "1e3de9cb3c7d"
+ },
+ "partia_6": {
+  "generator": "identyczny jak komórka 61B (te same warianty i udziały)",
+  "nominalny": {
+   "CHAOS_PCT": 0,
+   "id": "G0001–G0360",
+   "inne_typy": 60,
+   "maili": 360,
+   "zamowien": 300
+  },
+  "prefiks": "G",
+  "stresowy": {
+   "CHAOS_PCT": 30,
+   "id": "G0361–G0420",
+   "inne_typy": 15,
+   "maili": 60,
+   "zamowien": 45
+  },
+  "zamrozenie": "plik + SHA przed pierwszą wysyłką; brak nadpisywania",
+  "ziarno": 20261201
+ },
+ "reguly_stopu": "wszystkie 420 maili, bez wczesnego zatrzymania, bez powtórek dla poprawy wyniku; raportowane obie partie (5 i 6) w pełni",
+ "status_partii_5": "w toku (75 ważnych rekordów z ~352 wysyłek); partia 5 zostanie dokończona na v7 bez zmian i zaraportowana w całości niezależnie od wyniku H1–H4",
+ "uprzaz": "ponawianie po stronie testu przy 502/503/504/524 (maks. 4, przerwy 30/60/120 s); mail bez odpowiedzi modelu po 4 próbach nie jest zapisywany i zostaje wysłany ponownie",
+ "v8_bez_zmian": "prompt i katalog, model gemini-3.5-flash-lite, temperature 0, próg confidence 0,85, polityka braków H, reguły klasyfikacji, idempotencja ref MAIL-<id>, kolejki",
+ "v8_sha": "dopisane doprecyzowaniem po zamrożeniu, przed pierwszą wysyłką partii 6",
+ "v8_testy_przed_zamrozeniem": "wyłącznie maile z partii 1–4 i testy chaosu; ZAKAZ użycia maili partii 5 i 6",
+ "v8_zmiany": [
+  "własne ponawianie /stany/{sku}: tylko 5xx/brak odpowiedzi, maks. 4 próby, backoff – jak dla ZK w v7 (etap 21)",
+  "ponawianie wywołania modelu przy 503/429/UNAVAILABLE/RESOURCE_EXHAUSTED: maks. 4 próby, odstępy rosnące"
+ ]
+}

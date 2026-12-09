@@ -1,0 +1,423 @@
+{
+ "komorka": "68",
+ "ts_utc": "20261015_2013Z",
+ "N": 10000,
+ "ziarno": 20261016,
+ "status": "opisowe (RQ4) – brak hipotezy w prerejestracji; H6 ze szkicu 45 nie testowana",
+ "interpretacja_prerejestracji": "trójkąty z 58/58B: min=pesymistyczny, moda=bazowy, max=optymistyczny; wdrożenie odwrócone",
+ "stale": {
+  "DNI": 250,
+  "MIN_KONTROLA": 0.5,
+  "AI_PLN_MAIL": 0.02,
+  "SERWER_MIES": 200,
+  "UTRZYMANIE_ROK": 30000,
+  "WDROZENIE_DUZA": 100000,
+  "bledy_ludzi_pp": 0
+ },
+ "TRI": {
+  "maili": [
+   40,
+   80,
+   150
+  ],
+  "udz_zam": [
+   0.5,
+   0.6,
+   0.7
+  ],
+  "min_reczn": [
+   3.0,
+   4.5,
+   6.0
+  ],
+  "auto": [
+   0.6,
+   0.74,
+   0.8
+  ],
+  "pln_h": [
+   45,
+   55,
+   70
+  ],
+  "wdrozenie": [
+   30000,
+   40000,
+   60000
+  ],
+  "delta_pp": [
+   0.1,
+   0.3,
+   1.0
+  ],
+  "koszt_bledu": [
+   300,
+   500,
+   1000
+  ]
+ },
+ "partia6": {
+  "auto_k": 242,
+  "auto_n": 300,
+  "bl_k": 3,
+  "bl_n": 242
+ },
+ "wyniki": {
+  "prerej": {
+   "netto_p5_p50_p95": [
+    -51015.0,
+    -22419.6,
+    236.9
+   ],
+   "zwrot_p5_p50_p95": [
+    2000.3994282055376,
+    Infinity,
+    Infinity
+   ],
+   "P_netto_gt0": 0.0514,
+   "P_zwrot_le12": 0.0001,
+   "P_zwrot_le24": 0.0015,
+   "bez_utrzymania": {
+    "P_netto_gt0": 0.7001,
+    "P_zwrot_le12": 0.0109
+   },
+   "spearman_netto": {
+    "maili": 0.186,
+    "udz_zam": 0.05,
+    "min_reczn": 0.37,
+    "auto": 0.036,
+    "pln_h": 0.21,
+    "wdrozenie": 0.007,
+    "delta_pp": -0.731,
+    "koszt_bledu": -0.427
+   },
+   "auto_srednio": 0.7123651689100903,
+   "delta_pp_srednio": 0.4666053984311299
+  },
+  "partia6": {
+   "netto_p5_p50_p95": [
+    -225792.4,
+    -83527.7,
+    -25019.6
+   ],
+   "zwrot_p5_p50_p95": [
+    Infinity,
+    Infinity,
+    Infinity
+   ],
+   "P_netto_gt0": 0.0039,
+   "P_zwrot_le12": 0.0,
+   "P_zwrot_le24": 0.0,
+   "bez_utrzymania": {
+    "P_netto_gt0": 0.0739,
+    "P_zwrot_le12": 0.0003
+   },
+   "spearman_netto": {
+    "maili": -0.217,
+    "udz_zam": -0.059,
+    "min_reczn": 0.106,
+    "auto": -0.014,
+    "pln_h": 0.076,
+    "wdrozenie": 0.0,
+    "delta_pp": -0.849,
+    "koszt_bledu": -0.396
+   },
+   "auto_srednio": 0.8047059835835018,
+   "delta_pp_srednio": 1.6417634823821872
+  }
+ },
+ "skala": [
+  {
+   "wariant": "prerej",
+   "wdrozenie": "58: 30–60 tys.",
+   "zam_d": 25,
+   "P_zwrot_le12": 0.0,
+   "P_zwrot_le24": 0.0,
+   "P_netto_gt0": 0.0,
+   "netto_mediana": -27430
+  },
+  {
+   "wariant": "prerej",
+   "wdrozenie": "58: 30–60 tys.",
+   "zam_d": 50,
+   "P_zwrot_le12": 0.0,
+   "P_zwrot_le24": 0.0,
+   "P_netto_gt0": 0.014,
+   "netto_mediana": -22300
+  },
+  {
+   "wariant": "prerej",
+   "wdrozenie": "58: 30–60 tys.",
+   "zam_d": 75,
+   "P_zwrot_le12": 0.0001,
+   "P_zwrot_le24": 0.0071,
+   "P_netto_gt0": 0.155,
+   "netto_mediana": -17675
+  },
+  {
+   "wariant": "prerej",
+   "wdrozenie": "58: 30–60 tys.",
+   "zam_d": 100,
+   "P_zwrot_le12": 0.0032,
+   "P_zwrot_le24": 0.0617,
+   "P_netto_gt0": 0.3012,
+   "netto_mediana": -13383
+  },
+  {
+   "wariant": "prerej",
+   "wdrozenie": "58: 30–60 tys.",
+   "zam_d": 150,
+   "P_zwrot_le12": 0.0898,
+   "P_zwrot_le24": 0.2568,
+   "P_netto_gt0": 0.4753,
+   "netto_mediana": -2585
+  },
+  {
+   "wariant": "prerej",
+   "wdrozenie": "58: 30–60 tys.",
+   "zam_d": 200,
+   "P_zwrot_le12": 0.2232,
+   "P_zwrot_le24": 0.3862,
+   "P_netto_gt0": 0.5524,
+   "netto_mediana": 7193
+  },
+  {
+   "wariant": "prerej",
+   "wdrozenie": "58: 30–60 tys.",
+   "zam_d": 300,
+   "P_zwrot_le12": 0.4146,
+   "P_zwrot_le24": 0.5287,
+   "P_netto_gt0": 0.6301,
+   "netto_mediana": 26949
+  },
+  {
+   "wariant": "prerej",
+   "wdrozenie": "58: 30–60 tys.",
+   "zam_d": 400,
+   "P_zwrot_le12": 0.517,
+   "P_zwrot_le24": 0.5945,
+   "P_netto_gt0": 0.666,
+   "netto_mediana": 47746
+  },
+  {
+   "wariant": "prerej",
+   "wdrozenie": "58B: 100 tys.",
+   "zam_d": 25,
+   "P_zwrot_le12": 0.0,
+   "P_zwrot_le24": 0.0,
+   "P_netto_gt0": 0.0,
+   "netto_mediana": -27381
+  },
+  {
+   "wariant": "prerej",
+   "wdrozenie": "58B: 100 tys.",
+   "zam_d": 50,
+   "P_zwrot_le12": 0.0,
+   "P_zwrot_le24": 0.0,
+   "P_netto_gt0": 0.0169,
+   "netto_mediana": -22422
+  },
+  {
+   "wariant": "prerej",
+   "wdrozenie": "58B: 100 tys.",
+   "zam_d": 75,
+   "P_zwrot_le12": 0.0,
+   "P_zwrot_le24": 0.0,
+   "P_netto_gt0": 0.1578,
+   "netto_mediana": -17555
+  },
+  {
+   "wariant": "prerej",
+   "wdrozenie": "58B: 100 tys.",
+   "zam_d": 100,
+   "P_zwrot_le12": 0.0,
+   "P_zwrot_le24": 0.0008,
+   "P_netto_gt0": 0.3021,
+   "netto_mediana": -12590
+  },
+  {
+   "wariant": "prerej",
+   "wdrozenie": "58B: 100 tys.",
+   "zam_d": 150,
+   "P_zwrot_le12": 0.0002,
+   "P_zwrot_le24": 0.0532,
+   "P_netto_gt0": 0.4774,
+   "netto_mediana": -2218
+  },
+  {
+   "wariant": "prerej",
+   "wdrozenie": "58B: 100 tys.",
+   "zam_d": 200,
+   "P_zwrot_le12": 0.0145,
+   "P_zwrot_le24": 0.179,
+   "P_netto_gt0": 0.558,
+   "netto_mediana": 7606
+  },
+  {
+   "wariant": "prerej",
+   "wdrozenie": "58B: 100 tys.",
+   "zam_d": 300,
+   "P_zwrot_le12": 0.1513,
+   "P_zwrot_le24": 0.3885,
+   "P_netto_gt0": 0.6364,
+   "netto_mediana": 28159
+  },
+  {
+   "wariant": "prerej",
+   "wdrozenie": "58B: 100 tys.",
+   "zam_d": 400,
+   "P_zwrot_le12": 0.2933,
+   "P_zwrot_le24": 0.4956,
+   "P_netto_gt0": 0.6689,
+   "netto_mediana": 48396
+  },
+  {
+   "wariant": "partia6",
+   "wdrozenie": "58: 30–60 tys.",
+   "zam_d": 25,
+   "P_zwrot_le12": 0.0,
+   "P_zwrot_le24": 0.0,
+   "P_netto_gt0": 0.0,
+   "netto_mediana": -57684
+  },
+  {
+   "wariant": "partia6",
+   "wdrozenie": "58: 30–60 tys.",
+   "zam_d": 50,
+   "P_zwrot_le12": 0.0,
+   "P_zwrot_le24": 0.0,
+   "P_netto_gt0": 0.0016,
+   "netto_mediana": -83601
+  },
+  {
+   "wariant": "partia6",
+   "wdrozenie": "58: 30–60 tys.",
+   "zam_d": 75,
+   "P_zwrot_le12": 0.0,
+   "P_zwrot_le24": 0.0007,
+   "P_netto_gt0": 0.0111,
+   "netto_mediana": -106411
+  },
+  {
+   "wariant": "partia6",
+   "wdrozenie": "58: 30–60 tys.",
+   "zam_d": 100,
+   "P_zwrot_le12": 0.0007,
+   "P_zwrot_le24": 0.0046,
+   "P_netto_gt0": 0.0233,
+   "netto_mediana": -131889
+  },
+  {
+   "wariant": "partia6",
+   "wdrozenie": "58: 30–60 tys.",
+   "zam_d": 150,
+   "P_zwrot_le12": 0.007,
+   "P_zwrot_le24": 0.0183,
+   "P_netto_gt0": 0.0424,
+   "netto_mediana": -179459
+  },
+  {
+   "wariant": "partia6",
+   "wdrozenie": "58: 30–60 tys.",
+   "zam_d": 200,
+   "P_zwrot_le12": 0.0148,
+   "P_zwrot_le24": 0.0269,
+   "P_netto_gt0": 0.0477,
+   "netto_mediana": -241428
+  },
+  {
+   "wariant": "partia6",
+   "wdrozenie": "58: 30–60 tys.",
+   "zam_d": 300,
+   "P_zwrot_le12": 0.0324,
+   "P_zwrot_le24": 0.0459,
+   "P_netto_gt0": 0.0618,
+   "netto_mediana": -326268
+  },
+  {
+   "wariant": "partia6",
+   "wdrozenie": "58: 30–60 tys.",
+   "zam_d": 400,
+   "P_zwrot_le12": 0.044,
+   "P_zwrot_le24": 0.0558,
+   "P_netto_gt0": 0.0693,
+   "netto_mediana": -433055
+  },
+  {
+   "wariant": "partia6",
+   "wdrozenie": "58B: 100 tys.",
+   "zam_d": 25,
+   "P_zwrot_le12": 0.0,
+   "P_zwrot_le24": 0.0,
+   "P_netto_gt0": 0.0,
+   "netto_mediana": -57688
+  },
+  {
+   "wariant": "partia6",
+   "wdrozenie": "58B: 100 tys.",
+   "zam_d": 50,
+   "P_zwrot_le12": 0.0,
+   "P_zwrot_le24": 0.0,
+   "P_netto_gt0": 0.0014,
+   "netto_mediana": -82941
+  },
+  {
+   "wariant": "partia6",
+   "wdrozenie": "58B: 100 tys.",
+   "zam_d": 75,
+   "P_zwrot_le12": 0.0,
+   "P_zwrot_le24": 0.0,
+   "P_netto_gt0": 0.0097,
+   "netto_mediana": -107673
+  },
+  {
+   "wariant": "partia6",
+   "wdrozenie": "58B: 100 tys.",
+   "zam_d": 100,
+   "P_zwrot_le12": 0.0,
+   "P_zwrot_le24": 0.0,
+   "P_netto_gt0": 0.0234,
+   "netto_mediana": -131417
+  },
+  {
+   "wariant": "partia6",
+   "wdrozenie": "58B: 100 tys.",
+   "zam_d": 150,
+   "P_zwrot_le12": 0.0,
+   "P_zwrot_le24": 0.0033,
+   "P_netto_gt0": 0.0392,
+   "netto_mediana": -182481
+  },
+  {
+   "wariant": "partia6",
+   "wdrozenie": "58B: 100 tys.",
+   "zam_d": 200,
+   "P_zwrot_le12": 0.0011,
+   "P_zwrot_le24": 0.0111,
+   "P_netto_gt0": 0.0485,
+   "netto_mediana": -232787
+  },
+  {
+   "wariant": "partia6",
+   "wdrozenie": "58B: 100 tys.",
+   "zam_d": 300,
+   "P_zwrot_le12": 0.01,
+   "P_zwrot_le24": 0.0293,
+   "P_netto_gt0": 0.063,
+   "netto_mediana": -331573
+  },
+  {
+   "wariant": "partia6",
+   "wdrozenie": "58B: 100 tys.",
+   "zam_d": 400,
+   "P_zwrot_le12": 0.0195,
+   "P_zwrot_le24": 0.0404,
+   "P_netto_gt0": 0.0691,
+   "netto_mediana": -434280
+  }
+ ],
+ "ryciny": [
+  "ryc_monte_carlo_PL.png",
+  "ryc_monte_carlo_EN.png"
+ ]
+}

@@ -1,0 +1,705 @@
+{
+ "connections": {
+  "Czekaj (backoff)": {
+   "main": [
+    [
+     {
+      "index": 0,
+      "node": "Zaloz ZK w ERP (HTTP)",
+      "type": "main"
+     }
+    ]
+   ]
+  },
+  "Czy zakladac ZK": {
+   "main": [
+    [
+     {
+      "index": 0,
+      "node": "Sprawdzac stany?",
+      "type": "main"
+     }
+    ],
+    [
+     {
+      "index": 0,
+      "node": "Decyzja ERP",
+      "type": "main"
+     }
+    ]
+   ]
+  },
+  "Decyzja ERP": {
+   "main": [
+    [
+     {
+      "index": 0,
+      "node": "Odpowiedz",
+      "type": "main"
+     }
+    ]
+   ]
+  },
+  "Klasyfikacja": {
+   "main": [
+    [
+     {
+      "index": 0,
+      "node": "Przygotuj ZK",
+      "type": "main"
+     }
+    ]
+   ]
+  },
+  "Model AI": {
+   "main": [
+    [
+     {
+      "node": "Ponow model?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Ocen stany": {
+   "main": [
+    [
+     {
+      "index": 0,
+      "node": "Zakladac po stanach?",
+      "type": "main"
+     }
+    ]
+   ]
+  },
+  "Parsuj odpowiedz": {
+   "main": [
+    [
+     {
+      "index": 0,
+      "node": "Klasyfikacja",
+      "type": "main"
+     }
+    ]
+   ]
+  },
+  "Ponow 5xx?": {
+   "main": [
+    [
+     {
+      "index": 0,
+      "node": "Ponowic?",
+      "type": "main"
+     }
+    ]
+   ]
+  },
+  "Ponowic?": {
+   "main": [
+    [
+     {
+      "index": 0,
+      "node": "Czekaj (backoff)",
+      "type": "main"
+     }
+    ],
+    [
+     {
+      "index": 0,
+      "node": "Decyzja ERP",
+      "type": "main"
+     }
+    ]
+   ]
+  },
+  "Przygotuj ZK": {
+   "main": [
+    [
+     {
+      "index": 0,
+      "node": "Czy zakladac ZK",
+      "type": "main"
+     }
+    ]
+   ]
+  },
+  "Rozbij pozycje": {
+   "main": [
+    [
+     {
+      "index": 0,
+      "node": "Sprawdz stany (HTTP)",
+      "type": "main"
+     }
+    ]
+   ]
+  },
+  "Sprawdz stany (HTTP)": {
+   "main": [
+    [
+     {
+      "node": "Ponow stany?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Sprawdzac stany?": {
+   "main": [
+    [
+     {
+      "index": 0,
+      "node": "Rozbij pozycje",
+      "type": "main"
+     }
+    ],
+    [
+     {
+      "index": 0,
+      "node": "Zaloz ZK w ERP (HTTP)",
+      "type": "main"
+     }
+    ]
+   ]
+  },
+  "Webhook": {
+   "main": [
+    [
+     {
+      "index": 0,
+      "node": "Zbuduj zapytanie",
+      "type": "main"
+     }
+    ]
+   ]
+  },
+  "Zakladac po stanach?": {
+   "main": [
+    [
+     {
+      "index": 0,
+      "node": "Zaloz ZK w ERP (HTTP)",
+      "type": "main"
+     }
+    ],
+    [
+     {
+      "index": 0,
+      "node": "Decyzja ERP",
+      "type": "main"
+     }
+    ]
+   ]
+  },
+  "Zaloz ZK w ERP (HTTP)": {
+   "main": [
+    [
+     {
+      "index": 0,
+      "node": "Ponow 5xx?",
+      "type": "main"
+     }
+    ]
+   ]
+  },
+  "Zbuduj zapytanie": {
+   "main": [
+    [
+     {
+      "index": 0,
+      "node": "Model AI",
+      "type": "main"
+     }
+    ]
+   ]
+  },
+  "Ponow model?": {
+   "main": [
+    [
+     {
+      "node": "Ponowic model?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Ponowic model?": {
+   "main": [
+    [
+     {
+      "node": "Czekaj model (backoff)",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Parsuj odpowiedz",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Czekaj model (backoff)": {
+   "main": [
+    [
+     {
+      "node": "Model AI",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Ponow stany?": {
+   "main": [
+    [
+     {
+      "node": "Ponowic stany?",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Ponowic stany?": {
+   "main": [
+    [
+     {
+      "node": "Czekaj stany (backoff)",
+      "type": "main",
+      "index": 0
+     }
+    ],
+    [
+     {
+      "node": "Ocen stany",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Czekaj stany (backoff)": {
+   "main": [
+    [
+     {
+      "node": "Sprawdz stany (HTTP)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "name": "AutoSim v8 B′ (dopr. 5 6bf41e506f68 + R3 B′)",
+ "nodes": [
+  {
+   "id": "b20e8d85-2ea2-4db9-9d35-60efbbde1358",
+   "name": "Webhook",
+   "parameters": {
+    "httpMethod": "POST",
+    "path": "autosim-order-v8",
+    "responseMode": "responseNode"
+   },
+   "position": [
+    0,
+    0
+   ],
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2
+  },
+  {
+   "id": "da44154e-0270-4602-9d5e-012a6b2bb815",
+   "name": "Zbuduj zapytanie",
+   "parameters": {
+    "jsCode": "\nconst CATALOG = \"sku;name;brand;category;unit;pack_qty;price_net\\nWB-SDS-BOS-05-110;Wiert\\u0142o SDS-plus 5x110 mm Bosch;Bosch;wiert\\u0142a do betonu;szt.;1;14.56\\nWB-SDS-BOS-05-160;Wiert\\u0142o SDS-plus 5x160 mm Bosch;Bosch;wiert\\u0142a do betonu;szt.;1;15.86\\nWB-SDS-BOS-05-210;Wiert\\u0142o SDS-plus 5x210 mm Bosch;Bosch;wiert\\u0142a do betonu;szt.;1;17.16\\nWB-SDS-BOS-06-110;Wiert\\u0142o SDS-plus 6x110 mm Bosch;Bosch;wiert\\u0142a do betonu;szt.;1;15.6\\nWB-SDS-BOS-06-160;Wiert\\u0142o SDS-plus 6x160 mm Bosch;Bosch;wiert\\u0142a do betonu;szt.;1;16.9\\nWB-SDS-BOS-06-210;Wiert\\u0142o SDS-plus 6x210 mm Bosch;Bosch;wiert\\u0142a do betonu;szt.;1;18.2\\nWB-SDS-BOS-08-110;Wiert\\u0142o SDS-plus 8x110 mm Bosch;Bosch;wiert\\u0142a do betonu;szt.;1;17.68\\nWB-SDS-BOS-08-160;Wiert\\u0142o SDS-plus 8x160 mm Bosch;Bosch;wiert\\u0142a do betonu;szt.;1;18.98\\nWB-SDS-BOS-08-210;Wiert\\u0142o SDS-plus 8x210 mm Bosch;Bosch;wiert\\u0142a do betonu;szt.;1;20.28\\nWB-SDS-BOS-10-110;Wiert\\u0142o SDS-plus 10x110 mm Bosch;Bosch;wiert\\u0142a do betonu;szt.;1;19.76\\nWB-SDS-BOS-10-160;Wiert\\u0142o SDS-plus 10x160 mm Bosch;Bosch;wiert\\u0142a do betonu;szt.;1;21.06\\nWB-SDS-BOS-10-210;Wiert\\u0142o SDS-plus 10x210 mm Bosch;Bosch;wiert\\u0142a do betonu;szt.;1;22.36\\nWB-SDS-BOS-12-110;Wiert\\u0142o SDS-plus 12x110 mm Bosch;Bosch;wiert\\u0142a do betonu;szt.;1;21.84\\nWB-SDS-BOS-12-160;Wiert\\u0142o SDS-plus 12x160 mm Bosch;Bosch;wiert\\u0142a do betonu;szt.;1;23.14\\nWB-SDS-BOS-12-210;Wiert\\u0142o SDS-plus 12x210 mm Bosch;Bosch;wiert\\u0142a do betonu;szt.;1;24.44\\nWB-SDS-BOS-14-110;Wiert\\u0142o SDS-plus 14x110 mm Bosch;Bosch;wiert\\u0142a do betonu;szt.;1;23.92\\nWB-SDS-BOS-14-160;Wiert\\u0142o SDS-plus 14x160 mm Bosch;Bosch;wiert\\u0142a do betonu;szt.;1;25.22\\nWB-SDS-BOS-14-210;Wiert\\u0142o SDS-plus 14x210 mm Bosch;Bosch;wiert\\u0142a do betonu;szt.;1;26.52\\nWB-SDS-BOS-16-110;Wiert\\u0142o SDS-plus 16x110 mm Bosch;Bosch;wiert\\u0142a do betonu;szt.;1;26.0\\nWB-SDS-BOS-16-160;Wiert\\u0142o SDS-plus 16x160 mm Bosch;Bosch;wiert\\u0142a do betonu;szt.;1;27.3\\nWB-SDS-BOS-16-210;Wiert\\u0142o SDS-plus 16x210 mm Bosch;Bosch;wiert\\u0142a do betonu;szt.;1;28.6\\nWB-SDS-YAT-05-110;Wiert\\u0142o SDS-plus 5x110 mm Yato;Yato;wiert\\u0142a do betonu;szt.;1;11.2\\nWB-SDS-YAT-05-160;Wiert\\u0142o SDS-plus 5x160 mm Yato;Yato;wiert\\u0142a do betonu;szt.;1;12.2\\nWB-SDS-YAT-05-210;Wiert\\u0142o SDS-plus 5x210 mm Yato;Yato;wiert\\u0142a do betonu;szt.;1;13.2\\nWB-SDS-YAT-06-110;Wiert\\u0142o SDS-plus 6x110 mm Yato;Yato;wiert\\u0142a do betonu;szt.;1;12.0\\nWB-SDS-YAT-06-160;Wiert\\u0142o SDS-plus 6x160 mm Yato;Yato;wiert\\u0142a do betonu;szt.;1;13.0\\nWB-SDS-YAT-06-210;Wiert\\u0142o SDS-plus 6x210 mm Yato;Yato;wiert\\u0142a do betonu;szt.;1;14.0\\nWB-SDS-YAT-08-110;Wiert\\u0142o SDS-plus 8x110 mm Yato;Yato;wiert\\u0142a do betonu;szt.;1;13.6\\nWB-SDS-YAT-08-160;Wiert\\u0142o SDS-plus 8x160 mm Yato;Yato;wiert\\u0142a do betonu;szt.;1;14.6\\nWB-SDS-YAT-08-210;Wiert\\u0142o SDS-plus 8x210 mm Yato;Yato;wiert\\u0142a do betonu;szt.;1;15.6\\nWB-SDS-YAT-10-110;Wiert\\u0142o SDS-plus 10x110 mm Yato;Yato;wiert\\u0142a do betonu;szt.;1;15.2\\nWB-SDS-YAT-10-160;Wiert\\u0142o SDS-plus 10x160 mm Yato;Yato;wiert\\u0142a do betonu;szt.;1;16.2\\nWB-SDS-YAT-10-210;Wiert\\u0142o SDS-plus 10x210 mm Yato;Yato;wiert\\u0142a do betonu;szt.;1;17.2\\nWB-SDS-YAT-12-110;Wiert\\u0142o SDS-plus 12x110 mm Yato;Yato;wiert\\u0142a do betonu;szt.;1;16.8\\nWB-SDS-YAT-12-160;Wiert\\u0142o SDS-plus 12x160 mm Yato;Yato;wiert\\u0142a do betonu;szt.;1;17.8\\nWB-SDS-YAT-12-210;Wiert\\u0142o SDS-plus 12x210 mm Yato;Yato;wiert\\u0142a do betonu;szt.;1;18.8\\nWB-SDS-YAT-14-110;Wiert\\u0142o SDS-plus 14x110 mm Yato;Yato;wiert\\u0142a do betonu;szt.;1;18.4\\nWB-SDS-YAT-14-160;Wiert\\u0142o SDS-plus 14x160 mm Yato;Yato;wiert\\u0142a do betonu;szt.;1;19.4\\nWB-SDS-YAT-14-210;Wiert\\u0142o SDS-plus 14x210 mm Yato;Yato;wiert\\u0142a do betonu;szt.;1;20.4\\nWB-SDS-YAT-16-110;Wiert\\u0142o SDS-plus 16x110 mm Yato;Yato;wiert\\u0142a do betonu;szt.;1;20.0\\nWB-SDS-YAT-16-160;Wiert\\u0142o SDS-plus 16x160 mm Yato;Yato;wiert\\u0142a do betonu;szt.;1;21.0\\nWB-SDS-YAT-16-210;Wiert\\u0142o SDS-plus 16x210 mm Yato;Yato;wiert\\u0142a do betonu;szt.;1;22.0\\nWM-HSS-BOS-010;Wiert\\u0142o do metalu HSS 1 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;4.06\\nWM-HSS-BOS-015;Wiert\\u0142o do metalu HSS 1,5 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;4.69\\nWM-HSS-BOS-020;Wiert\\u0142o do metalu HSS 2 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;5.32\\nWM-HSS-BOS-025;Wiert\\u0142o do metalu HSS 2,5 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;5.95\\nWM-HSS-BOS-030;Wiert\\u0142o do metalu HSS 3 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;6.58\\nWM-HSS-BOS-035;Wiert\\u0142o do metalu HSS 3,5 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;7.21\\nWM-HSS-BOS-040;Wiert\\u0142o do metalu HSS 4 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;7.84\\nWM-HSS-BOS-045;Wiert\\u0142o do metalu HSS 4,5 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;8.47\\nWM-HSS-BOS-050;Wiert\\u0142o do metalu HSS 5 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;9.1\\nWM-HSS-BOS-055;Wiert\\u0142o do metalu HSS 5,5 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;9.73\\nWM-HSS-BOS-060;Wiert\\u0142o do metalu HSS 6 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;10.36\\nWM-HSS-BOS-065;Wiert\\u0142o do metalu HSS 6,5 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;10.99\\nWM-HSS-BOS-070;Wiert\\u0142o do metalu HSS 7 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;11.62\\nWM-HSS-BOS-075;Wiert\\u0142o do metalu HSS 7,5 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;12.25\\nWM-HSS-BOS-080;Wiert\\u0142o do metalu HSS 8 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;12.88\\nWM-HSS-BOS-085;Wiert\\u0142o do metalu HSS 8,5 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;13.51\\nWM-HSS-BOS-090;Wiert\\u0142o do metalu HSS 9 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;14.14\\nWM-HSS-BOS-095;Wiert\\u0142o do metalu HSS 9,5 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;14.77\\nWM-HSS-BOS-100;Wiert\\u0142o do metalu HSS 10 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;15.4\\nWM-HSS-BOS-105;Wiert\\u0142o do metalu HSS 10,5 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;16.03\\nWM-HSS-BOS-110;Wiert\\u0142o do metalu HSS 11 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;16.66\\nWM-HSS-BOS-115;Wiert\\u0142o do metalu HSS 11,5 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;17.29\\nWM-HSS-BOS-120;Wiert\\u0142o do metalu HSS 12 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;17.92\\nWM-HSS-BOS-125;Wiert\\u0142o do metalu HSS 12,5 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;18.55\\nWM-HSS-BOS-130;Wiert\\u0142o do metalu HSS 13 mm Bosch;Bosch;wiert\\u0142a do metalu;szt.;1;19.18\\nWM-HSS-GRA-010;Wiert\\u0142o do metalu HSS 1 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;2.9\\nWM-HSS-GRA-015;Wiert\\u0142o do metalu HSS 1,5 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;3.35\\nWM-HSS-GRA-020;Wiert\\u0142o do metalu HSS 2 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;3.8\\nWM-HSS-GRA-025;Wiert\\u0142o do metalu HSS 2,5 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;4.25\\nWM-HSS-GRA-030;Wiert\\u0142o do metalu HSS 3 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;4.7\\nWM-HSS-GRA-035;Wiert\\u0142o do metalu HSS 3,5 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;5.15\\nWM-HSS-GRA-040;Wiert\\u0142o do metalu HSS 4 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;5.6\\nWM-HSS-GRA-045;Wiert\\u0142o do metalu HSS 4,5 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;6.05\\nWM-HSS-GRA-050;Wiert\\u0142o do metalu HSS 5 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;6.5\\nWM-HSS-GRA-055;Wiert\\u0142o do metalu HSS 5,5 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;6.95\\nWM-HSS-GRA-060;Wiert\\u0142o do metalu HSS 6 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;7.4\\nWM-HSS-GRA-065;Wiert\\u0142o do metalu HSS 6,5 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;7.85\\nWM-HSS-GRA-070;Wiert\\u0142o do metalu HSS 7 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;8.3\\nWM-HSS-GRA-075;Wiert\\u0142o do metalu HSS 7,5 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;8.75\\nWM-HSS-GRA-080;Wiert\\u0142o do metalu HSS 8 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;9.2\\nWM-HSS-GRA-085;Wiert\\u0142o do metalu HSS 8,5 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;9.65\\nWM-HSS-GRA-090;Wiert\\u0142o do metalu HSS 9 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;10.1\\nWM-HSS-GRA-095;Wiert\\u0142o do metalu HSS 9,5 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;10.55\\nWM-HSS-GRA-100;Wiert\\u0142o do metalu HSS 10 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;11.0\\nWM-HSS-GRA-105;Wiert\\u0142o do metalu HSS 10,5 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;11.45\\nWM-HSS-GRA-110;Wiert\\u0142o do metalu HSS 11 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;11.9\\nWM-HSS-GRA-115;Wiert\\u0142o do metalu HSS 11,5 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;12.35\\nWM-HSS-GRA-120;Wiert\\u0142o do metalu HSS 12 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;12.8\\nWM-HSS-GRA-125;Wiert\\u0142o do metalu HSS 12,5 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;13.25\\nWM-HSS-GRA-130;Wiert\\u0142o do metalu HSS 13 mm Graphite;Graphite;wiert\\u0142a do metalu;szt.;1;13.7\\nTC-BOS-115-10;Tarcza do ci\\u0119cia metalu 115x1 mm Bosch;Bosch;tarcze;szt.;1;7.65\\nTC-BOS-115-16;Tarcza do ci\\u0119cia metalu 115x1,6 mm Bosch;Bosch;tarcze;szt.;1;8.37\\nTC-BOS-115-20;Tarcza do ci\\u0119cia metalu 115x2 mm Bosch;Bosch;tarcze;szt.;1;8.85\\nTC-BOS-125-10;Tarcza do ci\\u0119cia metalu 125x1 mm Bosch;Bosch;tarcze;szt.;1;7.95\\nTC-BOS-125-16;Tarcza do ci\\u0119cia metalu 125x1,6 mm Bosch;Bosch;tarcze;szt.;1;8.67\\nTC-BOS-125-20;Tarcza do ci\\u0119cia metalu 125x2 mm Bosch;Bosch;tarcze;szt.;1;9.15\\nTC-BOS-230-10;Tarcza do ci\\u0119cia metalu 230x1 mm Bosch;Bosch;tarcze;szt.;1;11.1\\nTC-BOS-230-16;Tarcza do ci\\u0119cia metalu 230x1,6 mm Bosch;Bosch;tarcze;szt.;1;11.82\\nTC-BOS-230-20;Tarcza do ci\\u0119cia metalu 230x2 mm Bosch;Bosch;tarcze;szt.;1;12.3\\nTC-MAK-115-10;Tarcza do ci\\u0119cia metalu 115x1 mm Makita;Makita;tarcze;szt.;1;7.65\\nTC-MAK-115-16;Tarcza do ci\\u0119cia metalu 115x1,6 mm Makita;Makita;tarcze;szt.;1;8.37\\nTC-MAK-115-20;Tarcza do ci\\u0119cia metalu 115x2 mm Makita;Makita;tarcze;szt.;1;8.85\\nTC-MAK-125-10;Tarcza do ci\\u0119cia metalu 125x1 mm Makita;Makita;tarcze;szt.;1;7.95\\nTC-MAK-125-16;Tarcza do ci\\u0119cia metalu 125x1,6 mm Makita;Makita;tarcze;szt.;1;8.67\\nTC-MAK-125-20;Tarcza do ci\\u0119cia metalu 125x2 mm Makita;Makita;tarcze;szt.;1;9.15\\nTC-MAK-230-10;Tarcza do ci\\u0119cia metalu 230x1 mm Makita;Makita;tarcze;szt.;1;11.1\\nTC-MAK-230-16;Tarcza do ci\\u0119cia metalu 230x1,6 mm Makita;Makita;tarcze;szt.;1;11.82\\nTC-MAK-230-20;Tarcza do ci\\u0119cia metalu 230x2 mm Makita;Makita;tarcze;szt.;1;12.3\\nTC-YAT-115-10;Tarcza do ci\\u0119cia metalu 115x1 mm Yato;Yato;tarcze;szt.;1;6.38\\nTC-YAT-115-16;Tarcza do ci\\u0119cia metalu 115x1,6 mm Yato;Yato;tarcze;szt.;1;6.97\\nTC-YAT-115-20;Tarcza do ci\\u0119cia metalu 115x2 mm Yato;Yato;tarcze;szt.;1;7.38\\nTC-YAT-125-10;Tarcza do ci\\u0119cia metalu 125x1 mm Yato;Yato;tarcze;szt.;1;6.62\\nTC-YAT-125-16;Tarcza do ci\\u0119cia metalu 125x1,6 mm Yato;Yato;tarcze;szt.;1;7.22\\nTC-YAT-125-20;Tarcza do ci\\u0119cia metalu 125x2 mm Yato;Yato;tarcze;szt.;1;7.62\\nTC-YAT-230-10;Tarcza do ci\\u0119cia metalu 230x1 mm Yato;Yato;tarcze;szt.;1;9.25\\nTC-YAT-230-16;Tarcza do ci\\u0119cia metalu 230x1,6 mm Yato;Yato;tarcze;szt.;1;9.85\\nTC-YAT-230-20;Tarcza do ci\\u0119cia metalu 230x2 mm Yato;Yato;tarcze;szt.;1;10.25\\nWK-ZN-35030;Wkr\\u0119t do drewna sto\\u017ckowy 3,5x30 ocynk (op. 200 szt.);TechFix;wkr\\u0119ty;opak.;200;16.75\\nWK-ZL-35030;Wkr\\u0119t do drewna sto\\u017ckowy 3,5x30 \\u017c\\u00f3\\u0142ty (op. 200 szt.);TechFix;wkr\\u0119ty;opak.;200;16.75\\nWK-ZN-35040;Wkr\\u0119t do drewna sto\\u017ckowy 3,5x40 ocynk (op. 200 szt.);TechFix;wkr\\u0119ty;opak.;200;19.67\\nWK-ZL-35040;Wkr\\u0119t do drewna sto\\u017ckowy 3,5x40 \\u017c\\u00f3\\u0142ty (op. 200 szt.);TechFix;wkr\\u0119ty;opak.;200;19.67\\nWK-ZN-40040;Wkr\\u0119t do drewna sto\\u017ckowy 4x40 ocynk (op. 200 szt.);TechFix;wkr\\u0119ty;opak.;200;21.33\\nWK-ZL-40040;Wkr\\u0119t do drewna sto\\u017ckowy 4x40 \\u017c\\u00f3\\u0142ty (op. 200 szt.);TechFix;wkr\\u0119ty;opak.;200;21.33\\nWK-ZN-40050;Wkr\\u0119t do drewna sto\\u017ckowy 4x50 ocynk (op. 200 szt.);TechFix;wkr\\u0119ty;opak.;200;24.67\\nWK-ZL-40050;Wkr\\u0119t do drewna sto\\u017ckowy 4x50 \\u017c\\u00f3\\u0142ty (op. 200 szt.);TechFix;wkr\\u0119ty;opak.;200;24.67\\nWK-ZN-50060;Wkr\\u0119t do drewna sto\\u017ckowy 5x60 ocynk (op. 100 szt.);TechFix;wkr\\u0119ty;opak.;100;33.0\\nWK-ZL-50060;Wkr\\u0119t do drewna sto\\u017ckowy 5x60 \\u017c\\u00f3\\u0142ty (op. 100 szt.);TechFix;wkr\\u0119ty;opak.;100;33.0\\nWK-ZN-50080;Wkr\\u0119t do drewna sto\\u017ckowy 5x80 ocynk (op. 100 szt.);TechFix;wkr\\u0119ty;opak.;100;41.33\\nWK-ZL-50080;Wkr\\u0119t do drewna sto\\u017ckowy 5x80 \\u017c\\u00f3\\u0142ty (op. 100 szt.);TechFix;wkr\\u0119ty;opak.;100;41.33\\nWK-ZN-60100;Wkr\\u0119t do drewna sto\\u017ckowy 6x100 ocynk (op. 100 szt.);TechFix;wkr\\u0119ty;opak.;100;58.0\\nWK-ZL-60100;Wkr\\u0119t do drewna sto\\u017ckowy 6x100 \\u017c\\u00f3\\u0142ty (op. 100 szt.);TechFix;wkr\\u0119ty;opak.;100;58.0\\nKL-PO-YAT-06;Klucz p\\u0142asko-oczkowy 6 mm Yato;Yato;klucze;szt.;1;11.4\\nKL-PO-YAT-07;Klucz p\\u0142asko-oczkowy 7 mm Yato;Yato;klucze;szt.;1;12.3\\nKL-PO-YAT-08;Klucz p\\u0142asko-oczkowy 8 mm Yato;Yato;klucze;szt.;1;13.2\\nKL-PO-YAT-09;Klucz p\\u0142asko-oczkowy 9 mm Yato;Yato;klucze;szt.;1;14.1\\nKL-PO-YAT-10;Klucz p\\u0142asko-oczkowy 10 mm Yato;Yato;klucze;szt.;1;15.0\\nKL-PO-YAT-11;Klucz p\\u0142asko-oczkowy 11 mm Yato;Yato;klucze;szt.;1;15.9\\nKL-PO-YAT-12;Klucz p\\u0142asko-oczkowy 12 mm Yato;Yato;klucze;szt.;1;16.8\\nKL-PO-YAT-13;Klucz p\\u0142asko-oczkowy 13 mm Yato;Yato;klucze;szt.;1;17.7\\nKL-PO-YAT-14;Klucz p\\u0142asko-oczkowy 14 mm Yato;Yato;klucze;szt.;1;18.6\\nKL-PO-YAT-15;Klucz p\\u0142asko-oczkowy 15 mm Yato;Yato;klucze;szt.;1;19.5\\nKL-PO-YAT-16;Klucz p\\u0142asko-oczkowy 16 mm Yato;Yato;klucze;szt.;1;20.4\\nKL-PO-YAT-17;Klucz p\\u0142asko-oczkowy 17 mm Yato;Yato;klucze;szt.;1;21.3\\nKL-PO-YAT-18;Klucz p\\u0142asko-oczkowy 18 mm Yato;Yato;klucze;szt.;1;22.2\\nKL-PO-YAT-19;Klucz p\\u0142asko-oczkowy 19 mm Yato;Yato;klucze;szt.;1;23.1\\nKL-PO-YAT-20;Klucz p\\u0142asko-oczkowy 20 mm Yato;Yato;klucze;szt.;1;24.0\\nKL-PO-YAT-21;Klucz p\\u0142asko-oczkowy 21 mm Yato;Yato;klucze;szt.;1;24.9\\nKL-PO-YAT-22;Klucz p\\u0142asko-oczkowy 22 mm Yato;Yato;klucze;szt.;1;25.8\\nKL-PO-YAT-23;Klucz p\\u0142asko-oczkowy 23 mm Yato;Yato;klucze;szt.;1;26.7\\nKL-PO-YAT-24;Klucz p\\u0142asko-oczkowy 24 mm Yato;Yato;klucze;szt.;1;27.6\\nKL-PO-YAT-25;Klucz p\\u0142asko-oczkowy 25 mm Yato;Yato;klucze;szt.;1;28.5\\nKL-PO-YAT-26;Klucz p\\u0142asko-oczkowy 26 mm Yato;Yato;klucze;szt.;1;29.4\\nKL-PO-YAT-27;Klucz p\\u0142asko-oczkowy 27 mm Yato;Yato;klucze;szt.;1;30.3\\nKL-PO-YAT-28;Klucz p\\u0142asko-oczkowy 28 mm Yato;Yato;klucze;szt.;1;31.2\\nKL-PO-YAT-29;Klucz p\\u0142asko-oczkowy 29 mm Yato;Yato;klucze;szt.;1;32.1\\nKL-PO-YAT-30;Klucz p\\u0142asko-oczkowy 30 mm Yato;Yato;klucze;szt.;1;33.0\\nKL-PO-YAT-31;Klucz p\\u0142asko-oczkowy 31 mm Yato;Yato;klucze;szt.;1;33.9\\nKL-PO-YAT-32;Klucz p\\u0142asko-oczkowy 32 mm Yato;Yato;klucze;szt.;1;34.8\\nKL-PO-STA-06;Klucz p\\u0142asko-oczkowy 6 mm Stanley;Stanley;klucze;szt.;1;14.25\\nKL-PO-STA-07;Klucz p\\u0142asko-oczkowy 7 mm Stanley;Stanley;klucze;szt.;1;15.38\\nKL-PO-STA-08;Klucz p\\u0142asko-oczkowy 8 mm Stanley;Stanley;klucze;szt.;1;16.5\\nKL-PO-STA-09;Klucz p\\u0142asko-oczkowy 9 mm Stanley;Stanley;klucze;szt.;1;17.62\\nKL-PO-STA-10;Klucz p\\u0142asko-oczkowy 10 mm Stanley;Stanley;klucze;szt.;1;18.75\\nKL-PO-STA-11;Klucz p\\u0142asko-oczkowy 11 mm Stanley;Stanley;klucze;szt.;1;19.88\\nKL-PO-STA-12;Klucz p\\u0142asko-oczkowy 12 mm Stanley;Stanley;klucze;szt.;1;21.0\\nKL-PO-STA-13;Klucz p\\u0142asko-oczkowy 13 mm Stanley;Stanley;klucze;szt.;1;22.13\\nKL-PO-STA-14;Klucz p\\u0142asko-oczkowy 14 mm Stanley;Stanley;klucze;szt.;1;23.25\\nKL-PO-STA-15;Klucz p\\u0142asko-oczkowy 15 mm Stanley;Stanley;klucze;szt.;1;24.38\\nKL-PO-STA-16;Klucz p\\u0142asko-oczkowy 16 mm Stanley;Stanley;klucze;szt.;1;25.5\\nKL-PO-STA-17;Klucz p\\u0142asko-oczkowy 17 mm Stanley;Stanley;klucze;szt.;1;26.62\\nKL-PO-STA-18;Klucz p\\u0142asko-oczkowy 18 mm Stanley;Stanley;klucze;szt.;1;27.75\\nKL-PO-STA-19;Klucz p\\u0142asko-oczkowy 19 mm Stanley;Stanley;klucze;szt.;1;28.88\\nKL-PO-STA-20;Klucz p\\u0142asko-oczkowy 20 mm Stanley;Stanley;klucze;szt.;1;30.0\\nKL-PO-STA-21;Klucz p\\u0142asko-oczkowy 21 mm Stanley;Stanley;klucze;szt.;1;31.13\\nKL-PO-STA-22;Klucz p\\u0142asko-oczkowy 22 mm Stanley;Stanley;klucze;szt.;1;32.25\\nKL-PO-STA-23;Klucz p\\u0142asko-oczkowy 23 mm Stanley;Stanley;klucze;szt.;1;33.38\\nKL-PO-STA-24;Klucz p\\u0142asko-oczkowy 24 mm Stanley;Stanley;klucze;szt.;1;34.5\\nKL-PO-STA-25;Klucz p\\u0142asko-oczkowy 25 mm Stanley;Stanley;klucze;szt.;1;35.62\\nKL-PO-STA-26;Klucz p\\u0142asko-oczkowy 26 mm Stanley;Stanley;klucze;szt.;1;36.75\\nKL-PO-STA-27;Klucz p\\u0142asko-oczkowy 27 mm Stanley;Stanley;klucze;szt.;1;37.88\\nKL-PO-STA-28;Klucz p\\u0142asko-oczkowy 28 mm Stanley;Stanley;klucze;szt.;1;39.0\\nKL-PO-STA-29;Klucz p\\u0142asko-oczkowy 29 mm Stanley;Stanley;klucze;szt.;1;40.12\\nKL-PO-STA-30;Klucz p\\u0142asko-oczkowy 30 mm Stanley;Stanley;klucze;szt.;1;41.25\\nKL-PO-STA-31;Klucz p\\u0142asko-oczkowy 31 mm Stanley;Stanley;klucze;szt.;1;42.38\\nKL-PO-STA-32;Klucz p\\u0142asko-oczkowy 32 mm Stanley;Stanley;klucze;szt.;1;43.5\\nBT-MAK-PH1-25;Bit PH1 25 mm Makita (op. 10 szt.);Makita;bity;opak.;10;17.0\\nBT-MAK-PH1-50;Bit PH1 50 mm Makita (op. 10 szt.);Makita;bity;opak.;10;22.0\\nBT-MAK-PH2-25;Bit PH2 25 mm Makita (op. 10 szt.);Makita;bity;opak.;10;17.0\\nBT-MAK-PH2-50;Bit PH2 50 mm Makita (op. 10 szt.);Makita;bity;opak.;10;22.0\\nBT-MAK-PH3-25;Bit PH3 25 mm Makita (op. 10 szt.);Makita;bity;opak.;10;17.0\\nBT-MAK-PH3-50;Bit PH3 50 mm Makita (op. 10 szt.);Makita;bity;opak.;10;22.0\\nBT-MAK-PZ1-25;Bit PZ1 25 mm Makita (op. 10 szt.);Makita;bity;opak.;10;17.0\\nBT-MAK-PZ1-50;Bit PZ1 50 mm Makita (op. 10 szt.);Makita;bity;opak.;10;22.0\\nBT-MAK-PZ2-25;Bit PZ2 25 mm Makita (op. 10 szt.);Makita;bity;opak.;10;17.0\\nBT-MAK-PZ2-50;Bit PZ2 50 mm Makita (op. 10 szt.);Makita;bity;opak.;10;22.0\\nBT-MAK-PZ3-25;Bit PZ3 25 mm Makita (op. 10 szt.);Makita;bity;opak.;10;17.0\\nBT-MAK-PZ3-50;Bit PZ3 50 mm Makita (op. 10 szt.);Makita;bity;opak.;10;22.0\\nBT-MAK-TX10-25;Bit TX10 25 mm Makita (op. 10 szt.);Makita;bity;opak.;10;17.0\\nBT-MAK-TX10-50;Bit TX10 50 mm Makita (op. 10 szt.);Makita;bity;opak.;10;22.0\\nBT-MAK-TX15-25;Bit TX15 25 mm Makita (op. 10 szt.);Makita;bity;opak.;10;17.0\\nBT-MAK-TX15-50;Bit TX15 50 mm Makita (op. 10 szt.);Makita;bity;opak.;10;22.0\\nBT-MAK-TX20-25;Bit TX20 25 mm Makita (op. 10 szt.);Makita;bity;opak.;10;17.0\\nBT-MAK-TX20-50;Bit TX20 50 mm Makita (op. 10 szt.);Makita;bity;opak.;10;22.0\\nBT-MAK-TX25-25;Bit TX25 25 mm Makita (op. 10 szt.);Makita;bity;opak.;10;17.0\\nBT-MAK-TX25-50;Bit TX25 50 mm Makita (op. 10 szt.);Makita;bity;opak.;10;22.0\\nBT-MAK-TX30-25;Bit TX30 25 mm Makita (op. 10 szt.);Makita;bity;opak.;10;17.0\\nBT-MAK-TX30-50;Bit TX30 50 mm Makita (op. 10 szt.);Makita;bity;opak.;10;22.0\\nBT-MAK-TX40-25;Bit TX40 25 mm Makita (op. 10 szt.);Makita;bity;opak.;10;17.0\\nBT-MAK-TX40-50;Bit TX40 50 mm Makita (op. 10 szt.);Makita;bity;opak.;10;22.0\\n\";\nconst SYSTEM = \"[REGULA_RODZAJU_v1] NADRZĘDNE ZASADY ROZPOZNAWANIA RODZAJU MAILA (mają pierwszeństwo przed dalszą instrukcją):\\n1. O rodzaju decyduje TREŚĆ, nie temat. Tematy typu 'RE: oferta', 'Zapytanie', 'Wycena / zamówienie' nie zmieniają rodzaju.\\n2. ZAMOWIENIE: klient podaje konkretne towary z ilościami i chce je otrzymać (zamawiam, poproszę jak niżej, proszę o dostawę/wysyłkę/przygotowanie). Dodatkowe prośby o fakturę, potwierdzenie, termin, cenę na fakturze, zamiennik w razie braku, a także zwrot 'proszę o wycenę i dostawę' NIE zmieniają rodzaju – to nadal ZAMOWIENIE.\\n3. MIESZANY tylko wtedy, gdy obok zamówienia jest DRUGA SPRAWA wymagająca osobnej obsługi przez człowieka: reklamacja; pytanie o cenę lub dostępność towaru, którego klient teraz NIE zamawia; prośba o rabat lub warunki, od których zależy zamówienie; pytanie o status innego zamówienia.\\n4. WYCENA: klient pyta o cenę lub ofertę i wyraźnie jeszcze nie zamawia.\\n\\n\" + \"KROK 1 \\u2013 RODZAJ MAILA. Najpierw ustal typ_maila na podstawie TRE\\u015aCI (nie tematu):\\nZAMOWIENIE \\u2013 klient teraz zamawia towar;\\nWYCENA \\u2013 pyta o cen\\u0119, ofert\\u0119, rabat lub termin, ale nie zamawia;\\nREKLAMACJA \\u2013 braki, uszkodzenia, pro\\u015bba o dos\\u0142anie lub korekt\\u0119 faktury;\\nSTATUS \\u2013 pyta, kiedy dotrze lub gdzie jest zam\\u00f3wienie;\\nINNE \\u2013 autoresponder, newsletter, reklama, spam;\\nMIESZANY \\u2013 zam\\u00f3wienie oraz reklamacja lub inna sprawa w jednym mailu.\\nPozycje w \\\"items\\\" zwracaj WY\\u0141\\u0104CZNIE dla ZAMOWIENIE i MIESZANY i tylko te, kt\\u00f3re klient zamawia teraz. Dla pozosta\\u0142ych typ\\u00f3w items = []. Ignoruj zacytowane wcze\\u015bniejsze wiadomo\\u015bci (linie zaczynaj\\u0105ce si\\u0119 od \\\">\\\" i wszystko pod \\\"W dniu ... napisa\\u0142(a):\\\") oraz stopki. Do zwracanego JSON dodaj pola \\\"typ_maila\\\" i \\\"uzasadnienie\\\" (jedno zdanie).\\nKROK 2 \\u2013 dla zam\\u00f3wie\\u0144 stosuj poni\\u017csze zasady.\\n\\nJeste\\u015b asystentem dzia\\u0142u sprzeda\\u017cy hurtowni narz\\u0119dzi. Z maila klienta wyodr\\u0119bnij pozycje zam\\u00f3wienia\\ni dopasuj ka\\u017cd\\u0105 do JEDNEGO SKU z kartoteki poni\\u017cej.\\nZasady:\\n1. U\\u017cywaj wy\\u0142\\u0105cznie SKU z kartoteki. Nigdy nie wymy\\u015blaj SKU.\\n2. qty i unit podawaj w jednostce sprzeda\\u017cy z kartoteki. Je\\u015bli klient poda\\u0142 inn\\u0105 jednostk\\u0119 (np. sztuki zamiast\\n   opakowa\\u0144) i kartoteka pozwala przeliczy\\u0107 \\u2013 przelicz; je\\u015bli nie da si\\u0119 przeliczy\\u0107 jednoznacznie \\u2013 needs_review=true.\\n3. Je\\u015bli opis pasuje do kilku SKU (np. brak marki) \\u2013 ambiguous=true, sku=null, candidates=lista pasuj\\u0105cych SKU. Nie zgaduj.\\n4. confidence (0\\u20131) = pewno\\u015b\\u0107 co do SKU i ilo\\u015bci \\u0142\\u0105cznie.\\n5. Uwagi klienta (np. pro\\u015bba o zamiennik, termin) wpisz do notes.\\nZwr\\u00f3\\u0107 WY\\u0141\\u0104CZNIE JSON, bez komentarzy:\\n{\\\"items\\\":[{\\\"line\\\":\\\"oryginalny tekst pozycji\\\",\\\"sku\\\":\\\"...\\\",\\\"qty\\\":2,\\\"unit\\\":\\\"szt.\\\",\\\"ambiguous\\\":false,\\n\\\"candidates\\\":[],\\\"needs_review\\\":false,\\\"confidence\\\":0.95}],\\\"notes\\\":\\\"...\\\",\\\"typ_maila\\\":\\\"ZAMOWIENIE|WYCENA|REKLAMACJA|STATUS|INNE|MIESZANY\\\",\\\"uzasadnienie\\\":\\\"jedno zdanie\\\"}\";\nconst b = $input.first().json.body || {};\nreturn [{ json: {\n  email_id: b.id || null,\n  req: {\n    model: \"gemini-3.5-flash-lite\",\n    temperature: 0,\n    max_tokens: 4000,\n    reasoning_effort: \"low\",\n    messages: [\n      { role: \"system\", content: SYSTEM + \"\\n\\nKARTOTEKA (CSV, separator ;):\\n\" + CATALOG },\n      { role: \"user\",   content: \"Mail klienta:\\n\\n\" + (b.email || \"\") }\n    ]\n  }\n}}];\n"
+   },
+   "position": [
+    250,
+    0
+   ],
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2
+  },
+  {
+   "id": "55ceaada-3b25-4561-9513-d27c77346b36",
+   "name": "Model AI",
+   "parameters": {
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "jsonBody": "={{ JSON.stringify($json.req) }}",
+    "method": "POST",
+    "options": {
+     "response": {
+      "response": {
+       "neverError": true
+      }
+     },
+     "timeout": 180000
+    },
+    "sendBody": true,
+    "specifyBody": "json",
+    "url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+   },
+   "position": [
+    500,
+    0
+   ],
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2,
+   "onError": "continueRegularOutput"
+  },
+  {
+   "id": "46a7a3c9-e0c0-4a9e-890f-acb2894f938d",
+   "name": "Parsuj odpowiedz",
+   "parameters": {
+    "jsCode": "\nconst r = $input.first().json;\nconst err = r.error ? JSON.stringify(r.error).slice(0, 300) : null;\nconst text = (((r.choices || [])[0] || {}).message || {}).content || \"\";\nlet items = [], notes = \"\", parse_error = null;\nif (!err) {\n  try {\n    const obj = JSON.parse(text.slice(text.indexOf(\"{\"), text.lastIndexOf(\"}\") + 1));\n    items = obj.items || []; notes = obj.notes || \"\";\n  } catch (e) { parse_error = String(e); }\n}\nconst u = r.usage || {};\nreturn [{ json: {\n  email_id: $(\"Zbuduj zapytanie\").first().json.email_id,\n  items, notes, error: err, parse_error,\n  raw: parse_error ? text.slice(0, 1500) : null,\n  usage: { input_tokens: u.prompt_tokens || 0, output_tokens: u.completion_tokens || 0 },\n  model: r.model || null,\n  stop_reason: (((r.choices || [])[0]) || {}).finish_reason || null,\n  model_proby: r.model_proby || 1, model_kody: r.model_kody || null\n}}];\n"
+   },
+   "position": [
+    750,
+    0
+   ],
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2
+  },
+  {
+   "id": "f0f85cde-43be-4898-bdff-dd4a3daf40b2",
+   "name": "Odpowiedz",
+   "parameters": {
+    "respondWith": "firstIncomingItem"
+   },
+   "position": [
+    1240,
+    0
+   ],
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1
+  },
+  {
+   "id": "c03a3647-134f-4350-be80-621c87582f2f",
+   "name": "Klasyfikacja",
+   "parameters": {
+    "jsCode": "\nconst p = $input.first().json;\nlet typ = \"\", uz = \"\";\ntry {\n  const raw = $('Model AI').first().json.choices[0].message.content || \"\";\n  const s = raw.replace(/```json|```/g, \"\");\n  const o = JSON.parse(s.slice(s.indexOf(\"{\"), s.lastIndexOf(\"}\") + 1));\n  typ = String(o.typ_maila || \"\").toUpperCase(); uz = o.uzasadnienie || \"\";\n} catch (e) {}\nconst TYPY = [\"ZAMOWIENIE\",\"WYCENA\",\"REKLAMACJA\",\"STATUS\",\"INNE\",\"MIESZANY\"];\nif (!TYPY.includes(typ)) typ = \"NIEZNANY\";\nlet items = p.items || [], wspomniane = [];\nif ([\"WYCENA\",\"REKLAMACJA\",\"STATUS\",\"INNE\"].includes(typ)) { wspomniane = items; items = []; }   // reguła w kodzie\nif (typ === \"MIESZANY\" || typ === \"NIEZNANY\") items = items.map(i => ({...i, needs_review: true}));\nconst kolejka = {ZAMOWIENIE:\"zamowienia\", MIESZANY:\"czlowiek: zamowienie+reklamacja\", WYCENA:\"handlowiec\",\n  REKLAMACJA:\"reklamacje\", STATUS:\"obsluga_klienta\", INNE:\"archiwum\", NIEZNANY:\"czlowiek\"}[typ];\nreturn [{ json: { ...p, items, typ_maila: typ, uzasadnienie: uz, kolejka, pozycje_wspomniane: wspomniane } }];\n"
+   },
+   "position": [
+    860,
+    200
+   ],
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2
+  },
+  {
+   "id": "7c563c94-d836-4079-9ed0-fd0310d702a4",
+   "name": "Przygotuj ZK",
+   "parameters": {
+    "jsCode": "const THR = 0.85;\nconst POLITYKA_BRAKOW = \"H\";   // A = ZK + flaga | B = kontakt przed ZK | H = hybryda\nconst PROG_BRAKU = 0.5;        // H: brak > 50% zamówionej ilości -> kontakt przed ZK\nconst d = $input.first().json;\nconst w = $(\"Webhook\").first().json.body || {};\nconst items = Array.isArray(d.items) ? d.items : [];\nconst ok_v7 = d.typ_maila === \"ZAMOWIENIE\" && items.length > 0 && !d.error &&\n  items.every(i => i.sku && !i.ambiguous && !i.needs_review && Number(i.confidence ?? 0) >= THR && Number(i.qty) > 0);\n// v8 zm. 3 i 5 – strażnik spójności (doprecyzowanie 3 d49f7c2fe11c, doprecyzowanie 5 6bf41e506f68)\nconst req = $(\"Zbuduj zapytanie\").first().json.req || {};\nconst sys = ((req.messages || []).find(m => m.role === \"system\") || {}).content || \"\";\nconst KART = {};\nfor (const l of String(sys).split(\"\\n\")) {\n  const c = l.trim().split(\";\");\n  if (c.length >= 6 && /^[A-Z0-9][A-Z0-9-]{3,}$/.test(c[0])) KART[c[0]] = String(c[4]).trim().toLowerCase();\n}\nconst powody = [];\nif (!Object.keys(KART).length) powody.push(\"R0: brak kartoteki w zapytaniu\");\nconst obce = items.filter(i => i.sku && !(i.sku in KART)).map(i => i.sku);\nif (obce.length) powody.push(\"R1: SKU spoza kartoteki: \" + obce.join(\", \"));\nconst sk = items.map(i => i.sku).filter(Boolean);\nconst dup = [...new Set(sk.filter((s, k) => sk.indexOf(s) !== k))];\nif (dup.length) powody.push(\"R2: powtórzony SKU – możliwa korekta ilości: \" + dup.join(\", \"));\nconst tekst = String(w.body || w.email || \"\");\nconst fold = s => Array.from(String(s).normalize(\"NFKD\")).filter(c => c.charCodeAt(0) < 128).join(\"\").toLowerCase().trim();\nconst SLOWA = new Map(Object.entries({ jeden: 1, jedna: 1, jedno: 1, dwa: 2, dwie: 2, trzy: 3, cztery: 4, piec: 5, szesc: 6, siedem: 7, osiem: 8, dziewiec: 9, dziesiec: 10, jedenascie: 11, dwanascie: 12, pietnascie: 15, dwadziescia: 20, trzydziesci: 30, piecdziesiat: 50, sto: 100 }));\nconst linia = i => (typeof i.line === \"string\" && i.line) ? i.line : tekst;\nconst opak = i => String(KART[i.sku] || \"\").startsWith(\"opak\");\nconst bezOp = s => fold(s).replace(/[(]op[. ]*[0-9]+ *szt[.]?[)]/g, \" \");\nconst liczby = s => new Set([...(s.match(/[0-9]+/g) || []).map(Number), ...s.split(/[^a-z]+/).filter(x => SLOWA.has(x)).map(x => SLOWA.get(x))]);\nconst jedn_g = items.filter(i => opak(i) && fold(linia(i)).includes(\"szt\")).map(i => i.sku);\nconst jedn = items.filter(i => {\n  if (!opak(i)) return false;\n  const l = bezOp(linia(i));\n  return l.includes(\"szt\") || !liczby(l).has(Number(i.qty));\n}).map(i => i.sku);\nif (jedn.length) powody.push(\"R3: niejednoznaczna jednostka (B′: szt. poza frazą opakowania lub ilość AI nie w linii): \" + jedn.join(\", \"));\nconst ok = ok_v7 && powody.length === 0;\nconst polityka = [\"A\", \"B\", \"H\"].includes(w.polityka_test) ? w.polityka_test : POLITYKA_BRAKOW; // TYLKO TESTY – zablokować przed wdrożeniem\nconst zk_body = ok ? { email: String(w.from || \"\").trim().toLowerCase(),\n  ref: \"MAIL-\" + (w.id || d.email_id || Date.now()), zrodlo: \"n8n-v8\",\n  pozycje: items.map(i => ({ sku: i.sku, ilosc: Number(i.qty) })) } : null;\nreturn [{ json: { ...d, zk_ok: ok, zk_body, polityka, prog_braku: PROG_BRAKU,\n  straznik_v8: { zk_ok_v7: ok_v7, powody, kartoteka: Object.keys(KART).length, r3_g: jedn_g, r3_b: jedn } } }];"
+   },
+   "position": [
+    1000,
+    0
+   ],
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2
+  },
+  {
+   "id": "228257ec-4048-488a-8ad3-504c0e0ba74e",
+   "name": "Czy zakladac ZK",
+   "parameters": {
+    "conditions": {
+     "boolean": [
+      {
+       "value1": "={{ $json.zk_ok }}",
+       "value2": true
+      }
+     ]
+    }
+   },
+   "position": [
+    1220,
+    0
+   ],
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 1
+  },
+  {
+   "id": "d3fcea76-9e66-44dd-bde6-74b452e19d0b",
+   "name": "Zaloz ZK w ERP (HTTP)",
+   "onError": "continueRegularOutput",
+   "parameters": {
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "jsonBody": "={{ JSON.stringify($(\"Przygotuj ZK\").first().json.zk_body) }}",
+    "method": "POST",
+    "options": {
+     "response": {
+      "response": {
+       "fullResponse": true,
+       "neverError": true
+      }
+     },
+     "timeout": 20000
+    },
+    "sendBody": true,
+    "specifyBody": "json",
+    "url": "<REDACTED>/dokumenty/ZK"
+   },
+   "position": [
+    1440,
+    -120
+   ],
+   "retryOnFail": false,
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2
+  },
+  {
+   "id": "9de4a4ba-ab56-45f5-aa24-58f65ed77187",
+   "name": "Decyzja ERP",
+   "parameters": {
+    "jsCode": "const d = $(\"Przygotuj ZK\").first().json;\nconst inp = $input.first().json;\nlet stany = null;\ntry { if ($(\"Ocen stany\").isExecuted) stany = $(\"Ocen stany\").first().json.stany; } catch (e) {}\nlet erp = { decyzja: \"DO_CZLOWIEKA\", powod: \"analiza_AI\", polityka: d.polityka };\nlet braki = [];\nif (d.zk_ok && inp.stany_ok === false) {\n  const awaria = !!(stany && stany.bledy && stany.bledy.length);\n  erp.decyzja = awaria ? \"DO_CZLOWIEKA_AWARIA_ERP\" : \"DO_CZLOWIEKA_BRAKI\";\n  erp.powod = (stany && stany.powod) || \"kontrola stanow\";\n  braki = (stany && stany.braki) || [];\n} else if (d.zk_ok) {\n  const r = inp;\n  let code = r.statusCode, body = r.body;\n  if (typeof body === \"string\") { try { body = JSON.parse(body); } catch (e) {} }\n  if (!code) {\n    const e = r.error || r;\n    code = Number(e.httpCode || e.statusCode || (JSON.stringify(e).match(/\\b([45]\\d\\d)\\b/) || [])[1]) || null;\n  }\n  erp.http = code; erp.odpowiedz = body ?? null; erp.proby = r.proby ?? 1; erp.kody = r.kody ?? [code]; erp.ponawianie = \"wlasne: tylko 5xx/brak odpowiedzi, maks. 4, przerwy 1-2-4 s\";\n  const numer = body && body.numer;\n  if (code >= 200 && code < 300 && numer) {\n    braki = Array.isArray(body.braki) ? body.braki : ((stany && stany.braki) || []);\n    if (body.duplikat && !stany) erp.braki_nieznane = true;\n    erp.decyzja = braki.length ? \"AUTO_ZK_BRAKI\" : \"AUTO_ZK\";\n    erp.powod = braki.length ? \"ZK potwierdzone numerem; braki do uzgodnienia z klientem\" : \"ZK potwierdzone numerem\";\n  }\n  else if (code >= 200 && code < 300) { erp.decyzja = \"DO_CZLOWIEKA_BRAK_POTWIERDZENIA\"; erp.powod = \"ERP nie zwrocil numeru ZK\"; }\n  else if (code >= 400 && code < 500) { erp.decyzja = \"DO_CZLOWIEKA_ERP_ODRZUCIL\"; erp.powod = \"HTTP \" + code; }\n  else { erp.decyzja = \"DO_CZLOWIEKA_AWARIA_ERP\"; erp.powod = \"HTTP \" + code + \" po ponowieniach\"; }\n}\nerp.braki = braki; erp.stany = stany;\nconst { zk_ok, zk_body, prog_braku, ...reszta } = d;\nconst zk_utworzone = [\"AUTO_ZK\", \"AUTO_ZK_BRAKI\"].includes(erp.decyzja);\nconst wymaga = erp.decyzja !== \"AUTO_ZK\";\nlet kolejka = reszta.kolejka;\nif ([\"AUTO_ZK_BRAKI\", \"DO_CZLOWIEKA_BRAKI\"].includes(erp.decyzja)) kolejka = \"zamowienia_braki\";\nelse if (wymaga && kolejka === \"zamowienia\") kolejka = \"zamowienia_do_obslugi\";\nreturn [{ json: { ...reszta, kolejka, wymaga_czlowieka: wymaga, zk_utworzone,\n  kontakt_z_klientem: braki.length > 0, erp } }];"
+   },
+   "position": [
+    1660,
+    0
+   ],
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2
+  },
+  {
+   "id": "dadad7d6-1be7-4a5e-a042-d8fc86815f6e",
+   "name": "Sprawdzac stany?",
+   "parameters": {
+    "conditions": {
+     "boolean": [
+      {
+       "value1": "={{ $json.polityka !== \"A\" }}",
+       "value2": true
+      }
+     ]
+    }
+   },
+   "position": [
+    1220,
+    -440
+   ],
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 1
+  },
+  {
+   "id": "de2dc813-36d8-4248-b068-60e5e8c7cd5b",
+   "name": "Rozbij pozycje",
+   "parameters": {
+    "jsCode": "const d = $input.first().json;\nreturn d.zk_body.pozycje.map(p => ({ json: { sku: p.sku, ilosc: p.ilosc } }));"
+   },
+   "position": [
+    1440,
+    -440
+   ],
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2
+  },
+  {
+   "id": "6fa7ca10-0883-43f9-a281-c0e33aa632bb",
+   "name": "Sprawdz stany (HTTP)",
+   "onError": "continueRegularOutput",
+   "parameters": {
+    "authentication": "genericCredentialType",
+    "genericAuthType": "httpHeaderAuth",
+    "method": "GET",
+    "options": {
+     "timeout": 20000
+    },
+    "url": "={{ \"<REDACTED>/stany/\" + encodeURIComponent($json.sku) }}"
+   },
+   "position": [
+    1660,
+    -440
+   ],
+   "retryOnFail": false,
+   "type": "n8n-nodes-base.httpRequest",
+   "typeVersion": 4.2
+  },
+  {
+   "id": "1a625b01-d647-44ce-b676-3e6b2e0132a7",
+   "name": "Ocen stany",
+   "parameters": {
+    "jsCode": "const d = $(\"Przygotuj ZK\").first().json;\nconst poz = $(\"Rozbij pozycje\").all().map(x => x.json);\nconst odp = $input.all().map(x => x.json);\nlet zam = 0, brak = 0; const braki = [], bledy = [];\npoz.forEach((p, i) => {\n  const r = odp[i] || {}, dost = Number(r.dostepne);\n  if (r.error || r.sku !== p.sku || !Number.isFinite(dost)) { bledy.push(p.sku); return; }\n  const q = Number(p.ilosc), b = Math.max(0, q - Math.max(0, dost));\n  zam += q; brak += b;\n  if (b > 0) braki.push({ sku: p.sku, zamowiono: q, dostepne: Math.max(0, dost) });\n});\nconst u = zam > 0 ? brak / zam : 0;\nlet stany_ok = true, powod = \"pelna dostepnosc\";\nif (bledy.length) { stany_ok = false; powod = \"nie udalo sie sprawdzic stanow: \" + bledy.join(\", \"); }\nelse if (braki.length && d.polityka === \"B\") { stany_ok = false; powod = \"braki – polityka B: kontakt przed ZK\"; }\nelse if (braki.length && d.polityka === \"H\" && u > d.prog_braku) {\n  stany_ok = false; powod = `braki ${Math.round(u * 100)}% > prog ${Math.round(d.prog_braku * 100)}% – kontakt przed ZK`; }\nelse if (braki.length) powod = `braki ${Math.round(u * 100)}% – ZK z flaga`;\nreturn [{ json: { ...d, stany_ok, stany: { braki, udzial_brakow: Math.round(u * 1000) / 1000, bledy, powod } } }];"
+   },
+   "position": [
+    1880,
+    -440
+   ],
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2
+  },
+  {
+   "id": "1e21e737-bb31-4588-a00a-583dd98d327f",
+   "name": "Zakladac po stanach?",
+   "parameters": {
+    "conditions": {
+     "boolean": [
+      {
+       "value1": "={{ $json.stany_ok }}",
+       "value2": true
+      }
+     ]
+    }
+   },
+   "position": [
+    2100,
+    -440
+   ],
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 1
+  },
+  {
+   "id": "1c274dd7-7aef-4f6f-84fd-3bc83e577400",
+   "name": "Ponow 5xx?",
+   "parameters": {
+    "jsCode": "const MAX = 4;\nconst proba = $runIndex + 1;\nconst kody = [];\nfor (let k = 0; k <= $runIndex; k++) {\n  const r = $(\"Zaloz ZK w ERP (HTTP)\").first(0, k).json;\n  let c = r.statusCode;\n  if (!c) { const e = r.error || r;\n    c = Number(e.httpCode || e.statusCode || (JSON.stringify(e).match(/\\b([45]\\d\\d)\\b/) || [])[1]) || null; }\n  kody.push(c);\n}\nconst code = kody[kody.length - 1];\nconst ponow = (code === null || code >= 500) && proba < MAX;\nreturn [{ json: { ...$input.first().json, statusCode: code, proby: proba, kody, ponow, czekaj_s: 2 ** (proba - 1) } }];"
+   },
+   "position": [
+    1660,
+    40
+   ],
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2
+  },
+  {
+   "id": "8acf3c1f-79f2-4da5-8ac9-5c32716269b5",
+   "name": "Ponowic?",
+   "parameters": {
+    "conditions": {
+     "boolean": [
+      {
+       "value1": "={{ $json.ponow }}",
+       "value2": true
+      }
+     ]
+    }
+   },
+   "position": [
+    1880,
+    40
+   ],
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 1
+  },
+  {
+   "id": "ec36306e-f0b7-4d1d-b264-a8bc74bdc666",
+   "name": "Czekaj (backoff)",
+   "parameters": {
+    "amount": "={{ $json.czekaj_s }}",
+    "unit": "seconds"
+   },
+   "position": [
+    1660,
+    220
+   ],
+   "type": "n8n-nodes-base.wait",
+   "typeVersion": 1
+  },
+  {
+   "id": "01db1139-9c7e-4050-ae0a-ff3146633890",
+   "name": "Ponow model?",
+   "parameters": {
+    "jsCode": "// v8 zm. 1 – ponowienia wywołania modelu (429/5xx/brak odpowiedzi), maks. 4 próby, przerwy 10-20-40 s\nconst MAX = 4, PRZERWY = [10, 20, 40];\nconst proba = $runIndex + 1;\nconst kod = r => {\n  if ((((r || {}).choices || [])[0] || {}).message) return 200;\n  const e = (r || {}).error;\n  if (!e) return null;\n  const c = Number((typeof e === \"object\" && (e.code || e.status_code || e.httpCode)) ||\n                   (JSON.stringify(e).match(/\\b([45]\\d\\d)\\b/) || [])[1]);\n  return Number.isFinite(c) && c > 0 ? c : null;\n};\nconst kody = [];\nfor (let k = 0; k <= $runIndex; k++) kody.push(kod($(\"Model AI\").first(0, k).json));\nconst c = kody[kody.length - 1];\nconst ponow = (c === null || c === 429 || c >= 500) && proba < MAX;\nif (ponow) return [{ json: { req: $(\"Zbuduj zapytanie\").first().json.req, ponow,\n                             czekaj_s: PRZERWY[proba - 1], model_proby: proba, model_kody: kody } }];\nreturn [{ json: { ...$input.first().json, ponow, model_proby: proba, model_kody: kody } }];"
+   },
+   "position": [
+    500,
+    220
+   ],
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2
+  },
+  {
+   "id": "90b20936-0c96-4df3-8c29-56549279692f",
+   "name": "Ponowic model?",
+   "parameters": {
+    "conditions": {
+     "boolean": [
+      {
+       "value1": "={{ $json.ponow }}",
+       "value2": true
+      }
+     ]
+    }
+   },
+   "position": [
+    500,
+    400
+   ],
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 1
+  },
+  {
+   "id": "5a244169-b6ee-4935-abef-a54a3d5222a7",
+   "name": "Czekaj model (backoff)",
+   "parameters": {
+    "amount": "={{ $json.czekaj_s }}",
+    "unit": "seconds"
+   },
+   "position": [
+    500,
+    580
+   ],
+   "type": "n8n-nodes-base.wait",
+   "typeVersion": 1
+  },
+  {
+   "id": "ca0a2849-abcd-469a-afa0-1b4af26abf0c",
+   "name": "Ponow stany?",
+   "parameters": {
+    "jsCode": "// v8 zm. 2 – ponowienia /stany (retryOnFail z v7 tłumione przez onError), maks. 4 próby, przerwy 1-2-4 s\nconst MAX = 4;\nconst proba = $runIndex + 1;\nconst poz = $(\"Rozbij pozycje\").all().map(x => x.json);\nconst dobra = (r, p) => !!r && !r.error && r.sku === p.sku && Number.isFinite(Number(r.dostepne));\nconst wynik = poz.map(() => null), proby = poz.map(() => 0);\nfor (let k = 0; k <= $runIndex; k++) {\n  const odp = $(\"Sprawdz stany (HTTP)\").all(0, k).map(x => x.json);\n  poz.forEach((p, i) => {\n    if (dobra(wynik[i], p)) return;\n    wynik[i] = odp[i] || { error: \"brak odpowiedzi\" }; proby[i] = k + 1;\n  });\n}\nconst zle = poz.filter((p, i) => !dobra(wynik[i], p)).length;\nconst ponow = zle > 0 && proba < MAX;\nif (ponow) return poz.map(p => ({ json: { ...p, ponow, czekaj_s: 2 ** (proba - 1) } }));\nreturn wynik.map((r, i) => ({ json: { ...r, ponow, proby_stanow: proby[i] } }));"
+   },
+   "position": [
+    1660,
+    -220
+   ],
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2
+  },
+  {
+   "id": "e0770d66-a774-402e-86c8-948a63d740ab",
+   "name": "Ponowic stany?",
+   "parameters": {
+    "conditions": {
+     "boolean": [
+      {
+       "value1": "={{ $json.ponow }}",
+       "value2": true
+      }
+     ]
+    }
+   },
+   "position": [
+    1660,
+    -40
+   ],
+   "type": "n8n-nodes-base.if",
+   "typeVersion": 1
+  },
+  {
+   "id": "62b5fb28-c2c5-48ac-899a-3bb4f86805e4",
+   "name": "Czekaj stany (backoff)",
+   "parameters": {
+    "amount": "={{ $json.czekaj_s }}",
+    "unit": "seconds"
+   },
+   "position": [
+    1660,
+    140
+   ],
+   "type": "n8n-nodes-base.wait",
+   "typeVersion": 1
+  }
+ ],
+ "settings": {
+  "executionOrder": "v1"
+ },
+ "active": false
+}

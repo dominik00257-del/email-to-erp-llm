@@ -1,0 +1,55 @@
+{
+ "dokument": "prerejestracja_doprecyzowanie3",
+ "utworzono_utc": "2026-10-14T09:53:04.701666+00:00",
+ "poprzednie_dokumenty": [
+  "prerejestracja_20261013_1107_1e3de9cb3c7d.json",
+  "prerejestracja_doprecyzowanie2_20261013_1123Z_d6f4c26d1f86.json",
+  "prerejestracja_partia6_v8_20261013_1907Z_769043fa5821.json",
+  "prerejestracja_poprawka1_20261013_1109Z_a6ed9a2dc200.json"
+ ],
+ "stan_w_chwili_zapisu": {
+  "partia5": "zakończona 352/352 i oceniona (komórki 64–64C); wyniki H1/H2/H4 znane",
+  "H3": "NIE uruchomiono żadnego zapytania do modelu lokalnego",
+  "v8": "nie zbudowana",
+  "partia6": "nie wygenerowana"
+ },
+ "uzasadnienie": "Komórki 64B/64C: generator 61B zawsze zapisuje 'szt.', choć 38/211 towarów ma jm 'opak.'; w partii 5 dotyczy to 121 pozycji; przy dosłownym czytaniu 27/130 auto-ZK byłoby błędnych. Wariant mieszania słów rozrywa nawias '(op. N szt.)' (F0185). Poprawki dotyczą WYŁĄCZNIE przyszłych danych (partia 6) i v8; partia 5 i jej klucz pozostają zamrożone.",
+ "H3": {
+  "model_lokalny": "qwen3:8b przez Ollama (tag domyślny = kwantyzacja Q4_K_M)",
+  "rejestracja_wersji": "digest modelu i wersja Ollama zapisywane w dzienniku po pobraniu, PRZED pierwszym mailem",
+  "srodowisko": "Google Colab, GPU T4 16 GB",
+  "parametry": {
+   "temperature": 0,
+   "seed": 20261014,
+   "num_ctx": 16384,
+   "think": false,
+   "format": "json"
+  },
+  "wejscie": "identyczny prompt systemowy, katalog CSV i składanie treści maila jak w węźle 'Zbuduj zapytanie' v7 (SHA v7 e450d767aca2); bez zmian w treści prompta",
+  "proba": "320 unikalnych maili partii 5 (bez powtórek)",
+  "strona_chmurowa": "odpowiedzi Gemini z pierwszej ważnej wysyłki każdego maila w partii 5 (plik run_b05v7_szczegoly.jsonl, powtorzenie=False); chaos ERP nie wpływa na odczyt modelu",
+  "miara_glowna": "poprawny odczyt maila: typ_maila zgodny z kluczem ORAZ dla typu ZAMOWIENIE pozycje zgodne z kluczem (SKU z listy accept, ilość wg zamrożonego klucza, ta sama funkcja porównania co w komórce 64)",
+  "brak_lub_zly_JSON": "liczony jako odczyt niepoprawny (nie wykluczany)",
+  "awarie_techniczne": "restart/timeout Ollama (> 300 s) → ponowienie tego samego maila, max 3; ponowień NIE stosuje się z powodu treści odpowiedzi",
+  "test_rownowaznosci": "TOST dla różnicy par (lokalny − chmura), margines ±5 pp, α = 0,05: równoważność, gdy 90% przedział różnicy sparowanej mieści się w (−0,05; +0,05)",
+  "test_dodatkowy": "McNemar (dokładny) na parach rozbieżnych",
+  "wrazliwosc": "ta sama analiza przy dosłownym czytaniu 'szt.' dla towarów w opak. (jak 64C)",
+  "eksploracyjnie": [
+   "czas odpowiedzi na mail",
+   "zgodność samego typu maila",
+   "opcjonalnie Bielik 11B – nie jest testem H3"
+  ]
+ },
+ "v8_poprawka3_straznik_jednostek": {
+  "miejsce": "węzeł 'Przygotuj ZK' (kod deterministyczny), prompt bez zmian",
+  "regula": "jeśli towar pozycji ma w katalogu jm 'opak.', a w treści maila przy tej pozycji występuje jednostka sztukowa ('szt', 'sztuk', 'sztuki'), lub AI zwróciło ilość, która wymaga przeliczenia jednostek → wymaga_czlowieka = true, decyzja DO_CZLOWIEKA, powód 'niejednoznaczna jednostka'",
+  "uzupelnia": "dwie poprawki z prerejestracji 769043fa5821 (retry /stany, retry węzła AI dla 503/429)"
+ },
+ "partia6_poprawki_generatora": {
+  "jednostki": "w treści maila jednostka zgodna z jm katalogu ('3 opak.'); w kluczu unit = jm",
+  "warstwa_niejednoznaczna": "ok. 10% maili ZAMOWIENIE zawiera pozycję w 'szt.' dla towaru w 'opak.'; w kluczu ambiguous=true, oczekiwane = CZLOWIEK",
+  "mieszanie_slow": "nie rozrywa nawiasów ani zapisu rozmiaru opakowania",
+  "H2b": "auto-ZK z pozycją z warstwy niejednoznacznej liczony jako błąd",
+  "bez_zmian": "liczebności, warstwy i warunki z prerejestracji 769043fa5821; nowe ziarno i prefiks G jak tam"
+ }
+}
